@@ -1,0 +1,698 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "place-annotations-service",
+    "version": "reconstructed-from-decomp",
+    "x-reconstruction-note": "Reverse-engineered from decompiled RBX::OpenApi C++ client. Schemas & field types high-confidence; operation paths/methods solid; enum string values best-effort."
+  },
+  "paths": {
+    "/place-annotations-service/v1/create": {
+      "post": {
+        "operationId": "createAnnotation",
+        "tags": [
+          "Annotations"
+        ],
+        "x-host-prefix": "apis",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateAnnotationRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AnnotationResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/place-annotations-service/v1/channel-preference": {
+      "post": {
+        "operationId": "createOrUpdateChannelPreference",
+        "tags": [
+          "Annotations"
+        ],
+        "x-host-prefix": "apis",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ChannelPreferenceRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ChannelPreferenceResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/place-annotations-service/v1/place-preference": {
+      "post": {
+        "operationId": "createOrUpdatePlacePreference",
+        "tags": [
+          "Annotations"
+        ],
+        "x-host-prefix": "apis",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PlacePreferenceRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PlacePreferenceResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/place-annotations-service/v1/get-channel-preference": {
+      "post": {
+        "operationId": "getChannelPreference",
+        "tags": [
+          "Annotations"
+        ],
+        "x-host-prefix": "apis",
+        "parameters": [
+          {
+            "name": "channelId",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "placeId",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "userId",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ChannelPreferenceResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/place-annotations-service/v1/get-experiment": {
+      "post": {
+        "operationId": "getExperimentVariables",
+        "tags": [
+          "Annotations"
+        ],
+        "x-host-prefix": "apis",
+        "parameters": [
+          {
+            "name": "userId",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ExperimentVariablesResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/place-annotations-service/v1/get-place-preference": {
+      "post": {
+        "operationId": "getPlacePreference",
+        "tags": [
+          "Annotations"
+        ],
+        "x-host-prefix": "apis",
+        "parameters": [
+          {
+            "name": "placeId",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "userId",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PlacePreferenceResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/place-annotations-service/v1/{channelId}": {
+      "get": {
+        "operationId": "getThreadAnnotations",
+        "tags": [
+          "Annotations"
+        ],
+        "x-host-prefix": "apis",
+        "parameters": [
+          {
+            "name": "channelId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "pageSize",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "reverseOrder",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AnnotationThreadModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/place-annotations-service/v1/place": {
+      "get": {
+        "operationId": "getThreads",
+        "tags": [
+          "Annotations"
+        ],
+        "x-host-prefix": "apis",
+        "parameters": [
+          {
+            "name": "placeId",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "pageSize",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "resolved",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetThreadsResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/place-annotations-service/v1/update": {
+      "post": {
+        "operationId": "updateAnnotation",
+        "tags": [
+          "Annotations"
+        ],
+        "x-host-prefix": "apis",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateAnnotationRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AnnotationResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AnnotationResponseModel": {
+        "type": "object",
+        "properties": {
+          "uniqueId": {
+            "type": "string"
+          },
+          "authorId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "placeId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "taggedUsers": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "format": "int64"
+            }
+          },
+          "contents": {
+            "type": "string"
+          },
+          "createdUtc": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "lastModifiedUtc": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "type": {
+            "$ref": "#/components/schemas/AnnotationTypeEnum"
+          },
+          "position": {
+            "type": "string"
+          },
+          "messageId": {
+            "type": "string"
+          },
+          "channelId": {
+            "type": "string"
+          },
+          "parentId": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "uniqueId",
+          "authorId",
+          "placeId",
+          "taggedUsers",
+          "contents",
+          "createdUtc",
+          "lastModifiedUtc",
+          "type",
+          "position",
+          "messageId",
+          "channelId"
+        ]
+      },
+      "AnnotationThreadModel": {
+        "type": "object",
+        "properties": {
+          "channelId": {
+            "type": "string"
+          },
+          "annotations": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/AnnotationResponseModel"
+            }
+          },
+          "hasMore": {
+            "type": "boolean"
+          },
+          "replies": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "nextCursor": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "channelId",
+          "annotations",
+          "hasMore"
+        ]
+      },
+      "AnnotationTypeEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "ChannelContentPreferenceEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "ChannelPreferenceRequestModel": {
+        "type": "object",
+        "properties": {
+          "userId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "placeId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "channelId": {
+            "type": "string"
+          },
+          "channelContentPreference": {
+            "$ref": "#/components/schemas/ChannelContentPreferenceEnum"
+          }
+        },
+        "required": [
+          "userId",
+          "placeId",
+          "channelId",
+          "channelContentPreference"
+        ]
+      },
+      "ChannelPreferenceResponseModel": {
+        "type": "object",
+        "properties": {
+          "userId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "placeId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "channelId": {
+            "type": "string"
+          },
+          "channelContentPreference": {
+            "$ref": "#/components/schemas/ChannelContentPreferenceEnum"
+          }
+        },
+        "required": [
+          "userId",
+          "placeId",
+          "channelId",
+          "channelContentPreference"
+        ]
+      },
+      "CreateAnnotationRequestModel": {
+        "type": "object",
+        "properties": {
+          "uniqueId": {
+            "type": "string"
+          },
+          "authorId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "placeId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "taggedUsers": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "format": "int64"
+            }
+          },
+          "contents": {
+            "type": "string"
+          },
+          "position": {
+            "type": "string"
+          },
+          "type": {
+            "$ref": "#/components/schemas/AnnotationTypeEnum"
+          },
+          "parentId": {
+            "type": "string"
+          },
+          "channelId": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "uniqueId",
+          "authorId",
+          "placeId",
+          "taggedUsers",
+          "contents",
+          "position",
+          "type"
+        ]
+      },
+      "ExperimentVariablesResponseModel": {
+        "type": "object",
+        "properties": {
+          "enabled": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "enabled"
+        ]
+      },
+      "GetThreadsResponseModel": {
+        "type": "object",
+        "properties": {
+          "threads": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/AnnotationThreadModel"
+            }
+          },
+          "hasMore": {
+            "type": "boolean"
+          },
+          "nextCursor": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "threads",
+          "hasMore"
+        ]
+      },
+      "PlaceContentPreferenceEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "PlacePreferenceRequestModel": {
+        "type": "object",
+        "properties": {
+          "userId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "placeId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "placeContentPreference": {
+            "$ref": "#/components/schemas/PlaceContentPreferenceEnum"
+          }
+        },
+        "required": [
+          "userId",
+          "placeId",
+          "placeContentPreference"
+        ]
+      },
+      "PlacePreferenceResponseModel": {
+        "type": "object",
+        "properties": {
+          "userId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "placeId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "placeContentPreference": {
+            "$ref": "#/components/schemas/PlaceContentPreferenceEnum"
+          }
+        },
+        "required": [
+          "userId",
+          "placeId",
+          "placeContentPreference"
+        ]
+      },
+      "ResolveThreadRequestModel": {
+        "type": "object",
+        "properties": {
+          "channelId": {
+            "type": "string"
+          },
+          "userId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "placeId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "resolve": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "channelId",
+          "userId",
+          "placeId",
+          "resolve"
+        ]
+      },
+      "UpdateAnnotationRequestModel": {
+        "type": "object",
+        "properties": {
+          "channelId": {
+            "type": "string"
+          },
+          "uniqueId": {
+            "type": "string"
+          },
+          "userId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "placeId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "taggedUsers": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "format": "int64"
+            }
+          },
+          "contents": {
+            "type": "string"
+          },
+          "position": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "channelId",
+          "uniqueId",
+          "userId",
+          "placeId"
+        ]
+      }
+    }
+  }
+}

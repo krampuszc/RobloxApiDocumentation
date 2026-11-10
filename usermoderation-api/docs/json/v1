@@ -1,0 +1,73 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "usermoderation-api",
+    "version": "reconstructed-from-decomp",
+    "x-reconstruction-note": "Reverse-engineered from decompiled RBX::OpenApi C++ client. Schemas & field types high-confidence; operation paths/methods solid; enum string values best-effort."
+  },
+  "paths": {
+    "/v1/not-approved": {
+      "get": {
+        "operationId": "getNotApproved",
+        "tags": [
+          "UserModeration"
+        ],
+        "x-host-prefix": "usermoderation",
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/NotApprovedResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "BadUtteranceModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "ContextModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "NotApprovedResponseEvidenceDisplayMetaModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "NotApprovedResponseEvidenceElementsModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "NotApprovedResponseEvidenceModel": {
+        "type": "object",
+        "properties": {
+          "displayMeta": {
+            "$ref": "#/components/schemas/NotApprovedResponseEvidenceDisplayMetaModel"
+          },
+          "elements": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/NotApprovedResponseEvidenceElementsModel"
+            }
+          }
+        }
+      },
+      "NotApprovedResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "NotApprovedResponseViolationModel": {
+        "type": "object",
+        "properties": {}
+      }
+    }
+  }
+}

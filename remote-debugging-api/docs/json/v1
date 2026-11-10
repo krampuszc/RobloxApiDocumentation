@@ -1,0 +1,51 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "remote-debugging-api",
+    "version": "reconstructed-from-decomp",
+    "x-reconstruction-note": "Reverse-engineered from decompiled RBX::OpenApi C++ client. Schemas & field types high-confidence; operation paths/methods solid; enum string values best-effort."
+  },
+  "paths": {},
+  "components": {
+    "schemas": {
+      "DebuggerConnectionClientTypeEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "DebuggerConnectionInfoModel": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "userId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "placeId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "clientType": {
+            "$ref": "#/components/schemas/DebuggerConnectionClientTypeEnum"
+          }
+        },
+        "required": [
+          "id",
+          "userId",
+          "placeId",
+          "clientType"
+        ]
+      },
+      "DebuggerMessageModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "DebuggerMessageTypeEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      }
+    }
+  }
+}

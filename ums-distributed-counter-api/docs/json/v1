@@ -1,0 +1,123 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "ums-distributed-counter-api",
+    "version": "reconstructed-from-decomp",
+    "x-reconstruction-note": "Reverse-engineered from decompiled RBX::OpenApi C++ client. Schemas & field types high-confidence; operation paths/methods solid; enum string values best-effort."
+  },
+  "paths": {
+    "/x-unresolved/DistributedCounter/getValue": {
+      "get": {
+        "operationId": "getValue",
+        "tags": [
+          "DistributedCounter"
+        ],
+        "x-host-prefix": "apis",
+        "x-path-unresolved": true,
+        "parameters": [
+          {
+            "name": "universeId",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "name",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CounterValueResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/DistributedCounter/increment": {
+      "post": {
+        "operationId": "increment",
+        "tags": [
+          "DistributedCounter"
+        ],
+        "x-host-prefix": "apis",
+        "x-path-unresolved": true,
+        "parameters": [
+          {
+            "name": "universeId",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "name",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/IncrementRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CounterValueResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "CounterValueResponseModel": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string"
+          }
+        }
+      },
+      "IncrementRequestModel": {
+        "type": "object",
+        "properties": {
+          "delta": {
+            "type": "string"
+          },
+          "expires": {
+            "type": "integer",
+            "format": "int64"
+          }
+        }
+      }
+    }
+  }
+}

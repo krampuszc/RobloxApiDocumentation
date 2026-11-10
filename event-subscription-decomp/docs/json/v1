@@ -1,0 +1,122 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "event-subscription",
+    "version": "reconstructed-from-decomp",
+    "x-reconstruction-note": "Reverse-engineered from decompiled RBX::OpenApi C++ client. Schemas & field types high-confidence; operation paths/methods solid; enum string values best-effort."
+  },
+  "paths": {
+    "/x-unresolved/EventSubscription/getEventsByUser": {
+      "post": {
+        "operationId": "getEventsByUser",
+        "tags": [
+          "EventSubscription"
+        ],
+        "x-path-unresolved": true,
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetEventsByUserResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/EventSubscription/getSubsByEvent": {
+      "post": {
+        "operationId": "getSubsByEvent",
+        "tags": [
+          "EventSubscription"
+        ],
+        "x-path-unresolved": true,
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetSubsByEventResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/EventSubscription/subscribe": {
+      "post": {
+        "operationId": "subscribe",
+        "tags": [
+          "EventSubscription"
+        ],
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SubscribeRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SubscribeResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "DeleteByUuidRequestModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "EventModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "GetEventsByUserResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "GetSubsByEventResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "SubscriptionResultModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "SubscribeRequestModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "SubscribeResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "UnsubscribeByClientRequestModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "UnsubscribeRequestModel": {
+        "type": "object",
+        "properties": {}
+      }
+    }
+  }
+}

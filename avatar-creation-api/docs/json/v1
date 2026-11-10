@@ -1,0 +1,155 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "avatar-creation-api",
+    "version": "reconstructed-from-decomp",
+    "x-reconstruction-note": "Reverse-engineered from decompiled RBX::OpenApi C++ client. Schemas & field types high-confidence; operation paths/methods solid; enum string values best-effort."
+  },
+  "paths": {
+    "/x-unresolved/Schedule/get": {
+      "get": {
+        "operationId": "get",
+        "tags": [
+          "Schedule"
+        ],
+        "x-host-prefix": "apis",
+        "x-path-unresolved": true,
+        "parameters": [
+          {
+            "name": "debug",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "raw",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ReadScheduleResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/Schedule/submit": {
+      "post": {
+        "operationId": "submit",
+        "tags": [
+          "Schedule"
+        ],
+        "x-host-prefix": "apis",
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ScheduleRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SubmitJobResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "ContentItemModel": {
+        "type": "object",
+        "properties": {
+          "content_url": {
+            "type": "string"
+          },
+          "content_data": {
+            "type": "string"
+          },
+          "content_name": {
+            "type": "string"
+          },
+          "content_type": {
+            "type": "string"
+          }
+        }
+      },
+      "ReadEventItemModel": {
+        "type": "object",
+        "properties": {
+          "event_id": {
+            "type": "string"
+          },
+          "payload_string": {
+            "type": "string"
+          }
+        }
+      },
+      "ReadScheduleResponseModel": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "type": "string"
+          },
+          "content_data": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ContentItemModel"
+            }
+          },
+          "read_events": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ReadEventItemModel"
+            }
+          },
+          "error": {
+            "type": "string"
+          }
+        }
+      },
+      "ScheduleRequestModel": {
+        "type": "object",
+        "properties": {
+          "config_string": {
+            "type": "string"
+          },
+          "args_string": {
+            "type": "string"
+          }
+        }
+      },
+      "SubmitJobResponseModel": {
+        "type": "object",
+        "properties": {
+          "job_id": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "user-heartbeats-api",
+    "version": "reconstructed-from-decomp",
+    "x-reconstruction-note": "Reverse-engineered from decompiled RBX::OpenApi C++ client. Schemas & field types high-confidence; operation paths/methods solid; enum string values best-effort."
+  },
+  "paths": {},
+  "components": {
+    "schemas": {
+      "ActionInfoModel": {
+        "type": "object",
+        "properties": {
+          "loginActionInfo": {
+            "$ref": "#/components/schemas/LoginActionInfoModel"
+          },
+          "logoutActionInfo": {
+            "$ref": "#/components/schemas/LogoutActionInfoModel"
+          },
+          "universalAppActiveStateChangeActionInfo": {
+            "$ref": "#/components/schemas/UniversalAppActiveStateChangeActionInfoModel"
+          },
+          "studioJoinTestGameActionInfo": {
+            "$ref": "#/components/schemas/StudioJoinTestGameActionInfoModel"
+          },
+          "studioLeaveTestGameActionInfo": {
+            "$ref": "#/components/schemas/StudioLeaveTestGameActionInfoModel"
+          },
+          "gameLeaveActionInfo": {
+            "$ref": "#/components/schemas/GameLeaveActionInfoModel"
+          },
+          "gameJoinActionInfo": {
+            "$ref": "#/components/schemas/GameJoinActionInfoModel"
+          },
+          "teleportActionInfo": {
+            "$ref": "#/components/schemas/TeleportActionInfoModel"
+          },
+          "gameTeleportActionInfo": {
+            "$ref": "#/components/schemas/GameTeleportActionInfoModel"
+          },
+          "actionInfoCase": {
+            "$ref": "#/components/schemas/ActionInfoOneofCaseEnum"
+          }
+        }
+      },
+      "LoginActionInfoModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "LogoutActionInfoModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "UniversalAppActiveStateChangeActionInfoModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "StudioJoinTestGameActionInfoModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "StudioLeaveTestGameActionInfoModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "GameLeaveActionInfoModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "GameJoinActionInfoModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "TeleportActionInfoModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "GameTeleportActionInfoModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "ActionInfoOneofCaseEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "ActionReportModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "BulkPulseRequestModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "SessionInfoModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "GameLocationInfoModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "LocationInfoModel": {
+        "type": "object",
+        "properties": {
+          "websiteLocationInfo": {
+            "$ref": "#/components/schemas/RobloxWebsiteLocationInfoModel"
+          },
+          "universalAppLocationInfo": {
+            "$ref": "#/components/schemas/UniversalAppLocationInfoModel"
+          },
+          "studioLocationInfo": {
+            "$ref": "#/components/schemas/StudioLocationInfoModel"
+          },
+          "gameLocationInfo": {
+            "$ref": "#/components/schemas/GameLocationInfoModel"
+          },
+          "locationInfoCase": {
+            "$ref": "#/components/schemas/LocationInfoOneofCaseEnum"
+          }
+        }
+      },
+      "RobloxWebsiteLocationInfoModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "UniversalAppLocationInfoModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "StudioLocationInfoModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "LocationInfoOneofCaseEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "PulseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "UniversalAppActiveStateEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "user-access-api",
+    "version": "reconstructed-from-decomp",
+    "x-reconstruction-note": "Reverse-engineered from decompiled RBX::OpenApi C++ client. Schemas & field types high-confidence; operation paths/methods solid; enum string values best-effort."
+  },
+  "paths": {
+    "/x-unresolved/Default/userAccessGetNotApproved": {
+      "get": {
+        "operationId": "userAccessGetNotApproved",
+        "tags": [
+          "Default"
+        ],
+        "x-host-prefix": "usermoderation",
+        "x-path-unresolved": true,
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetNotApprovedResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "GetNotApprovedResponseModel": {
+        "type": "object",
+        "properties": {
+          "restriction": {
+            "$ref": "#/components/schemas/GetNotApprovedRestrictionModel"
+          }
+        }
+      },
+      "GetNotApprovedRestrictionModel": {
+        "type": "object",
+        "properties": {}
+      }
+    }
+  }
+}

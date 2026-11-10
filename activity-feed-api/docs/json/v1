@@ -1,0 +1,36 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "activity-feed-api",
+    "version": "reconstructed-from-decomp",
+    "x-reconstruction-note": "Reverse-engineered from decompiled RBX::OpenApi C++ client. Schemas & field types high-confidence; operation paths/methods solid; enum string values best-effort."
+  },
+  "paths": {},
+  "components": {
+    "schemas": {
+      "ActivityFeedInputEventModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "EventTypeEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "ClientTypeEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "WriteActivityHistoryRequestModel": {
+        "type": "object",
+        "properties": {
+          "events": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ActivityFeedInputEventModel"
+            }
+          }
+        }
+      }
+    }
+  }
+}

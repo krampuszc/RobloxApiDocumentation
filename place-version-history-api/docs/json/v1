@@ -1,0 +1,89 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "place-version-history-api",
+    "version": "reconstructed-from-decomp",
+    "x-reconstruction-note": "Reverse-engineered from decompiled RBX::OpenApi C++ client. Schemas & field types high-confidence; operation paths/methods solid; enum string values best-effort."
+  },
+  "paths": {
+    "/x-unresolved/PlaceVersion/getPlaceVersionHistory": {
+      "post": {
+        "operationId": "getPlaceVersionHistory",
+        "tags": [
+          "PlaceVersion"
+        ],
+        "x-path-unresolved": true,
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetPlaceVersionHistoryResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/PlaceVersion/updatePlaceVersionNotes": {
+      "post": {
+        "operationId": "updatePlaceVersionNotes",
+        "tags": [
+          "PlaceVersion"
+        ],
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdatePlaceVersionNotesRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UpdatePlaceVersionNotesResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "GetPlaceVersionHistoryResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "PlaceVersionModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "SaveTypeEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "UpdatePlaceVersionNotesRequestModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "UpdatePlaceVersionNotesResponseModel": {
+        "type": "object",
+        "properties": {
+          "placeVersion": {
+            "$ref": "#/components/schemas/PlaceVersionModel"
+          }
+        }
+      }
+    }
+  }
+}

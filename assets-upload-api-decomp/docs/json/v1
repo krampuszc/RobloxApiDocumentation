@@ -1,0 +1,669 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "assets-upload-api",
+    "version": "reconstructed-from-decomp",
+    "x-reconstruction-note": "Reverse-engineered from decompiled RBX::OpenApi C++ client. Schemas & field types high-confidence; operation paths/methods solid; enum string values best-effort."
+  },
+  "paths": {
+    "/assets/user-auth/v1/assets/{assetId}:archive": {
+      "post": {
+        "operationId": "sArchiveAsset",
+        "tags": [
+          "Asset"
+        ],
+        "x-host-prefix": "apis",
+        "parameters": [
+          {
+            "name": "assetId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AssetModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/assets/user-auth/v1/assets/{assetId}": {
+      "get": {
+        "operationId": "sGetAsset",
+        "tags": [
+          "Asset"
+        ],
+        "x-host-prefix": "apis",
+        "parameters": [
+          {
+            "name": "assetId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          },
+          {
+            "name": "readMask",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AssetModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/assets/user-auth/v1/assets/{assetId}:restore": {
+      "post": {
+        "operationId": "sRestoreAsset",
+        "tags": [
+          "Asset"
+        ],
+        "x-host-prefix": "apis",
+        "parameters": [
+          {
+            "name": "assetId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AssetModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/assets/user-auth/v1/assets/{assetId}/versions/{revisionId}": {
+      "get": {
+        "operationId": "assetsGetAssetVersion",
+        "tags": [
+          "AssetVersion"
+        ],
+        "x-host-prefix": "apis",
+        "parameters": [
+          {
+            "name": "assetId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          },
+          {
+            "name": "revisionId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AssetVersionModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/assets/user-auth/v1/assets/{assetId}/versions": {
+      "get": {
+        "operationId": "assetsListAssetVersions",
+        "tags": [
+          "AssetVersion"
+        ],
+        "x-host-prefix": "apis",
+        "parameters": [
+          {
+            "name": "assetId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          },
+          {
+            "name": "maxPageSize",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "pageToken",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "filter",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ListAssetVersionsResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/assets/user-auth/v1/assets/{assetId}/versions:rollback": {
+      "post": {
+        "operationId": "assetsRollbackAssetVersion",
+        "tags": [
+          "AssetVersion"
+        ],
+        "x-host-prefix": "apis",
+        "parameters": [
+          {
+            "name": "assetId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RollbackAssetVersionRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AssetVersionModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/assets/user-auth/v1/assets:multipartUpload": {
+      "post": {
+        "operationId": "assetsCreateAssetWithMultipartUpload",
+        "tags": [
+          "MultipartUpload"
+        ],
+        "x-host-prefix": "apis",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MultipartUploadStartRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MultipartUploadStartResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/assets/user-auth/v1/operations/{operationId}:multipartUploadComplete": {
+      "post": {
+        "operationId": "assetsMultipartUploadComplete",
+        "tags": [
+          "MultipartUpload"
+        ],
+        "x-host-prefix": "apis",
+        "parameters": [
+          {
+            "name": "operationId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/OperationModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/assets/user-auth/v1/assets/{assetId}:multipartUpload": {
+      "patch": {
+        "operationId": "assetsUpdateAssetWithMultipartUpload",
+        "tags": [
+          "MultipartUpload"
+        ],
+        "x-host-prefix": "apis",
+        "parameters": [
+          {
+            "name": "assetId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MultipartUploadStartRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MultipartUploadStartResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/assets/user-auth/v1/operations/{operationId}": {
+      "get": {
+        "operationId": "assetsGetOperation",
+        "tags": [
+          "UploadStatus"
+        ],
+        "x-host-prefix": "apis",
+        "parameters": [
+          {
+            "name": "operationId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/OperationModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AssetModel": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "revisionId": {
+            "type": "string"
+          },
+          "revisionCreateTime": {
+            "type": "string"
+          },
+          "assetId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "displayName": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "assetType": {
+            "$ref": "#/components/schemas/AssetTypeEnum"
+          },
+          "creationContext": {
+            "$ref": "#/components/schemas/CreationContextModel"
+          },
+          "moderationResult": {
+            "$ref": "#/components/schemas/ModerationResultModel"
+          },
+          "published": {
+            "type": "boolean"
+          },
+          "icon": {
+            "type": "string"
+          },
+          "previews": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PreviewModel"
+            }
+          },
+          "state": {
+            "$ref": "#/components/schemas/StateEnum"
+          },
+          "facebookSocialLink": {
+            "$ref": "#/components/schemas/SocialLinkModel"
+          },
+          "twitterSocialLink": {
+            "$ref": "#/components/schemas/SocialLinkModel"
+          },
+          "youtubeSocialLink": {
+            "$ref": "#/components/schemas/SocialLinkModel"
+          },
+          "twitchSocialLink": {
+            "$ref": "#/components/schemas/SocialLinkModel"
+          },
+          "discordSocialLink": {
+            "$ref": "#/components/schemas/SocialLinkModel"
+          },
+          "githubSocialLink": {
+            "$ref": "#/components/schemas/SocialLinkModel"
+          },
+          "robloxSocialLink": {
+            "$ref": "#/components/schemas/SocialLinkModel"
+          },
+          "guildedSocialLink": {
+            "$ref": "#/components/schemas/SocialLinkModel"
+          },
+          "devForumSocialLink": {
+            "$ref": "#/components/schemas/SocialLinkModel"
+          },
+          "tryAssetSocialLink": {
+            "$ref": "#/components/schemas/SocialLinkModel"
+          }
+        }
+      },
+      "AssetTypeEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "CreationContextModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "ModerationResultModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "PreviewModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "StateEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "SocialLinkModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "AssetVersionModel": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "createTime": {
+            "type": "string"
+          },
+          "creationContext": {
+            "$ref": "#/components/schemas/CreationContextModel"
+          },
+          "moderationResult": {
+            "$ref": "#/components/schemas/ModerationResultModel"
+          },
+          "published": {
+            "type": "boolean"
+          }
+        }
+      },
+      "CreateAssetMetadataModel": {
+        "type": "object",
+        "properties": {
+          "nonBlockingDependencyIssues": {
+            "$ref": "#/components/schemas/NonBlockingDependencyIssuesModel"
+          }
+        }
+      },
+      "NonBlockingDependencyIssuesModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "CreatorModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "ErrorInfoModel": {
+        "type": "object",
+        "properties": {
+          "reason": {
+            "type": "string"
+          },
+          "domain": {
+            "type": "string"
+          },
+          "metadata": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "FileModel": {
+        "type": "object",
+        "properties": {
+          "contentType": {
+            "type": "string"
+          },
+          "filesize": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "md5Checksum": {
+            "type": "string"
+          },
+          "chunkPlan": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        }
+      },
+      "ListAssetVersionsResponseModel": {
+        "type": "object",
+        "properties": {
+          "assetVersions": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/AssetVersionModel"
+            }
+          },
+          "nextPageToken": {
+            "type": "string"
+          }
+        }
+      },
+      "ModerationStateEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "MultipartUploadChunkCompleteRequestModel": {
+        "type": "object",
+        "properties": {
+          "chunkNum": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "eTag": {
+            "type": "string"
+          }
+        }
+      },
+      "MultipartUploadStartRequestModel": {
+        "type": "object",
+        "properties": {
+          "asset": {
+            "$ref": "#/components/schemas/AssetModel"
+          },
+          "file": {
+            "$ref": "#/components/schemas/FileModel"
+          },
+          "additionalParameters": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "MultipartUploadStartResponseModel": {
+        "type": "object",
+        "properties": {
+          "operationPath": {
+            "type": "string"
+          },
+          "uploadUrls": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PreSignedUploadUrlModel"
+            }
+          }
+        }
+      },
+      "PreSignedUploadUrlModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "OperationModel": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "operationId": {
+            "type": "string"
+          },
+          "done": {
+            "type": "boolean"
+          },
+          "metadata": {
+            "$ref": "#/components/schemas/CreateAssetMetadataModel"
+          },
+          "error": {
+            "$ref": "#/components/schemas/StatusModel"
+          },
+          "response": {
+            "$ref": "#/components/schemas/AssetModel"
+          }
+        }
+      },
+      "StatusModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "RollbackAssetVersionRequestModel": {
+        "type": "object",
+        "properties": {
+          "assetVersion": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "assetVersion"
+        ]
+      }
+    }
+  }
+}

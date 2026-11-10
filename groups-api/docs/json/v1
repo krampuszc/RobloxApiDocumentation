@@ -1,0 +1,135 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "groups-api",
+    "version": "reconstructed-from-decomp",
+    "x-reconstruction-note": "Reverse-engineered from decompiled RBX::OpenApi C++ client. Schemas & field types high-confidence; operation paths/methods solid; enum string values best-effort."
+  },
+  "paths": {
+    "/v2/groups": {
+      "get": {
+        "operationId": "getGroups",
+        "tags": [
+          "GroupsV2"
+        ],
+        "x-host-prefix": "groups",
+        "parameters": [
+          {
+            "name": "groupIds",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiArrayResponseGroupResponseV2Model"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v2/users/{userId}/groups/roles": {
+      "get": {
+        "operationId": "getUsersGroupsRoles",
+        "tags": [
+          "GroupsV2"
+        ],
+        "x-host-prefix": "groups",
+        "parameters": [
+          {
+            "name": "userId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          },
+          {
+            "name": "includeLocked",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "includeNotificationPreferences",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiArrayResponseGroupMembershipResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "ApiArrayResponseGroupMembershipResponseModel": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/GroupMembershipResponseModel"
+            }
+          }
+        }
+      },
+      "GroupMembershipResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "ApiArrayResponseGroupResponseV2Model": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/GroupResponseV2Model"
+            }
+          }
+        }
+      },
+      "GroupResponseV2Model": {
+        "type": "object",
+        "properties": {}
+      },
+      "GroupBasicResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "GroupRoleBasicResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "RelatedEntityTypeResponseGroupOwnerTypeModel": {
+        "type": "object",
+        "properties": {}
+      }
+    }
+  }
+}

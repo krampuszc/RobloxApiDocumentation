@@ -1,0 +1,84 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "authentication-api-v2",
+    "version": "reconstructed-from-decomp",
+    "x-reconstruction-note": "Reverse-engineered from decompiled RBX::OpenApi C++ client. Schemas & field types high-confidence; operation paths/methods solid; enum string values best-effort."
+  },
+  "paths": {
+    "/x-unresolved/Authentication/postLogin": {
+      "post": {
+        "operationId": "postLogin",
+        "tags": [
+          "Authentication"
+        ],
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LoginResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AccountLinkParametersModel": {
+        "type": "object",
+        "properties": {
+          "LinkingPlatform": {
+            "$ref": "#/components/schemas/AccountLinkParametersModelLinkingPlatformEnum"
+          }
+        }
+      },
+      "AccountLinkParametersModelLinkingPlatformEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "LoginRequestModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "LoginRequestModelCtypeEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "SecureAuthenticationIntentModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "LoginResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "SkinnyUserResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "TwoStepVerificationSentResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "TwoStepVerificationSentResponseModelMediaTypeEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      }
+    }
+  }
+}

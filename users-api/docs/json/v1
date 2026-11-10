@@ -1,0 +1,248 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "users-api",
+    "version": "reconstructed-from-decomp",
+    "x-reconstruction-note": "Reverse-engineered from decompiled RBX::OpenApi C++ client. Schemas & field types high-confidence; operation paths/methods solid; enum string values best-effort."
+  },
+  "paths": {
+    "/v1/users/{userId}": {
+      "get": {
+        "operationId": "getUsers",
+        "tags": [
+          "Users"
+        ],
+        "x-host-prefix": "users",
+        "parameters": [
+          {
+            "name": "userId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetUserResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/users/authenticated": {
+      "get": {
+        "operationId": "getUsersAuthenticated",
+        "tags": [
+          "Users"
+        ],
+        "x-host-prefix": "users",
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AuthenticatedUserResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/users/authenticated/age-bracket": {
+      "get": {
+        "operationId": "getUsersAuthenticatedAgeBracket",
+        "tags": [
+          "Users"
+        ],
+        "x-host-prefix": "users",
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UserAgeBracketResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/users/authenticated/country-code": {
+      "get": {
+        "operationId": "getUsersAuthenticatedCountryCode",
+        "tags": [
+          "Users"
+        ],
+        "x-host-prefix": "users",
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UserCountryCodeResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/users/authenticated/roles": {
+      "get": {
+        "operationId": "getUsersAuthenticatedRoles",
+        "tags": [
+          "Users"
+        ],
+        "x-host-prefix": "users",
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UserRolesResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/usernames/users": {
+      "post": {
+        "operationId": "postUsernamesUsers",
+        "tags": [
+          "Users"
+        ],
+        "x-host-prefix": "users",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MultiGetByUsernameRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiArrayResponseMultiGetUserByNameResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/users": {
+      "post": {
+        "operationId": "postUsers",
+        "tags": [
+          "Users"
+        ],
+        "x-host-prefix": "users",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MultiGetByUserIdRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiArrayResponseVerifiedBadgeUserResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "ApiArrayResponseMultiGetUserByNameResponseModel": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/MultiGetUserByNameResponseModel"
+            }
+          }
+        }
+      },
+      "MultiGetUserByNameResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "ApiArrayResponseVerifiedBadgeUserResponseModel": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/VerifiedBadgeUserResponseModel"
+            }
+          }
+        }
+      },
+      "VerifiedBadgeUserResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "AuthenticatedUserResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "GetUserResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "MultiGetByUserIdRequestModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "MultiGetByUsernameRequestModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "UserAgeBracketResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "UserCountryCodeResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "UserRolesResponseModel": {
+        "type": "object",
+        "properties": {}
+      }
+    }
+  }
+}

@@ -1,0 +1,696 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "asset-permissions-api",
+    "version": "reconstructed-from-decomp",
+    "x-reconstruction-note": "Reverse-engineered from decompiled RBX::OpenApi C++ client. Schemas & field types high-confidence; operation paths/methods solid; enum string values best-effort."
+  },
+  "paths": {
+    "/x-unresolved/AssetPermissions/batchCheckAssetPermissions": {
+      "post": {
+        "operationId": "batchCheckAssetPermissions",
+        "tags": [
+          "AssetPermissions"
+        ],
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BatchCheckAssetPermissionsRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BatchCheckAssetPermissionsResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/AssetPermissions/batchGetAssetAccessProperties": {
+      "post": {
+        "operationId": "batchGetAssetAccessProperties",
+        "tags": [
+          "AssetPermissions"
+        ],
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BatchGetAssetAccessPropertiesRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BatchGetAssetAccessPropertiesResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/AssetPermissions/batchGrantAssetPermissions": {
+      "post": {
+        "operationId": "batchGrantAssetPermissions",
+        "tags": [
+          "AssetPermissions"
+        ],
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BatchGrantAssetPermissionsRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BatchGrantAssetPermissionsResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/AssetPermissions/copyAssetPermissions": {
+      "post": {
+        "operationId": "copyAssetPermissions",
+        "tags": [
+          "AssetPermissions"
+        ],
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CopyUniverseAssetPermissionsRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CopyUniverseAssetPermissionsResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/AssetPermissions/getActionGatingStatus": {
+      "get": {
+        "operationId": "getActionGatingStatus",
+        "tags": [
+          "AssetPermissions"
+        ],
+        "x-host-prefix": "apis",
+        "x-path-unresolved": true,
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetAssetActionEligibilityStatusResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/AssetPermissions/getAssetDependencies": {
+      "get": {
+        "operationId": "getAssetDependencies",
+        "tags": [
+          "AssetPermissions"
+        ],
+        "x-host-prefix": "apis",
+        "x-path-unresolved": true,
+        "parameters": [
+          {
+            "name": "versionNumber",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "dependenciesDegree",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "includeAccessStatus",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "maxPageSize",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "pageToken",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetAssetDependenciesResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/AssetPermissions/getAssetPermissions": {
+      "get": {
+        "operationId": "getAssetPermissions",
+        "tags": [
+          "AssetPermissions"
+        ],
+        "x-host-prefix": "apis",
+        "x-path-unresolved": true,
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetAssetPermissionsResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/AssetPermissions/getGroupSettings": {
+      "get": {
+        "operationId": "getGroupSettings",
+        "tags": [
+          "AssetPermissions"
+        ],
+        "x-host-prefix": "apis",
+        "x-path-unresolved": true,
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CreatorSettingsModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/AssetPermissions/getIsGroupEligibleForBeta": {
+      "get": {
+        "operationId": "getIsGroupEligibleForBeta",
+        "tags": [
+          "AssetPermissions"
+        ],
+        "x-host-prefix": "apis",
+        "x-path-unresolved": true,
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/IsCreatorEligibleForBetaModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/AssetPermissions/getIsUserEligibleForBeta": {
+      "get": {
+        "operationId": "getIsUserEligibleForBeta",
+        "tags": [
+          "AssetPermissions"
+        ],
+        "x-host-prefix": "apis",
+        "x-path-unresolved": true,
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/IsCreatorEligibleForBetaModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/AssetPermissions/getOperationStatus": {
+      "get": {
+        "operationId": "getOperationStatus",
+        "tags": [
+          "AssetPermissions"
+        ],
+        "x-host-prefix": "apis",
+        "x-path-unresolved": true,
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/OperationModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/AssetPermissions/getUserSettings": {
+      "get": {
+        "operationId": "getUserSettings",
+        "tags": [
+          "AssetPermissions"
+        ],
+        "x-host-prefix": "apis",
+        "x-path-unresolved": true,
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CreatorSettingsModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/AssetPermissions/listUniverseAssetPermissions": {
+      "get": {
+        "operationId": "listUniverseAssetPermissions",
+        "tags": [
+          "AssetPermissions"
+        ],
+        "x-host-prefix": "apis",
+        "x-path-unresolved": true,
+        "parameters": [
+          {
+            "name": "maxPageSize",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "pageToken",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ListUniverseAssetPermissionsResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/AssetPermissions/updateGroupSettings": {
+      "post": {
+        "operationId": "updateGroupSettings",
+        "tags": [
+          "AssetPermissions"
+        ],
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateCreatorSettingsRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CreatorSettingsModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/AssetPermissions/updateUserSettings": {
+      "post": {
+        "operationId": "updateUserSettings",
+        "tags": [
+          "AssetPermissions"
+        ],
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateCreatorSettingsRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CreatorSettingsModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AccessStatusEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "ActionEligibilityModel": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "$ref": "#/components/schemas/EligibilityStatusEnum"
+          }
+        }
+      },
+      "EligibilityStatusEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "AnyModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "ApiPermissionStatusEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "AssetConsumerActionEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "AssetGrantRequestModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "AssetGrantableActionEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "AssetPermissionsCreatorTypeEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "AssetTypeEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "BatchCheckAssetPermissionsRequestModel": {
+        "type": "object",
+        "properties": {
+          "requests": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CheckAssetPermissionRequestModel"
+            }
+          }
+        }
+      },
+      "CheckAssetPermissionRequestModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "BatchCheckAssetPermissionsResponseModel": {
+        "type": "object",
+        "properties": {
+          "results": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CheckAssetPermissionResultModel"
+            }
+          }
+        }
+      },
+      "CheckAssetPermissionResultModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "BatchGetAssetAccessPropertiesRequestModel": {
+        "type": "object",
+        "properties": {
+          "requests": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/GetAssetAccessPropertiesRequestModel"
+            }
+          }
+        }
+      },
+      "GetAssetAccessPropertiesRequestModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "BatchGetAssetAccessPropertiesResponseModel": {
+        "type": "object",
+        "properties": {
+          "results": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/GetAssetAccessPropertiesResultModel"
+            }
+          }
+        }
+      },
+      "GetAssetAccessPropertiesResultModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "BatchGrantAssetPermissionErrorModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "ErrorCodeEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "BatchGrantAssetPermissionsRequestModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "SubjectTypeEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "BatchGrantAssetPermissionsResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "DependenciesGrantResultModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "SubjectModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "CheckAssetPermissionResponseModel": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "$ref": "#/components/schemas/ApiPermissionStatusEnum"
+          }
+        }
+      },
+      "ErrorModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "CopyAssetPermissionErrorModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "CopyAssetPermissionsResultModel": {
+        "type": "object",
+        "properties": {
+          "errors": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CopyAssetPermissionErrorModel"
+            }
+          }
+        }
+      },
+      "CopyUniverseAssetPermissionsRequestModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "CopyUniverseAssetPermissionsResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "CreatorModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "CreatorSettingsModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "GetAssetAccessPropertiesResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "GetAssetActionEligibilityStatusResponseModel": {
+        "type": "object",
+        "properties": {
+          "CanBeDistributedOnStore": {
+            "$ref": "#/components/schemas/ActionEligibilityModel"
+          },
+          "CanBeShared": {
+            "$ref": "#/components/schemas/ActionEligibilityModel"
+          },
+          "CanBeSetToOpenUse": {
+            "$ref": "#/components/schemas/ActionEligibilityModel"
+          }
+        }
+      },
+      "GetAssetDependenciesResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "GetAssetDependenciesResultModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "GetAssetPermissionsResponseModel": {
+        "type": "object",
+        "properties": {
+          "results": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/GetAssetPermissionsResultModel"
+            }
+          }
+        }
+      },
+      "GetAssetPermissionsResultModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "PermissionLevelEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "IsCreatorEligibleForBetaModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "ListUniverseAssetPermissionsResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "ListUniverseAssetPermissionsResultModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "OperationModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "StatusModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "UpdateCreatorSettingsRequestModel": {
+        "type": "object",
+        "properties": {}
+      }
+    }
+  }
+}

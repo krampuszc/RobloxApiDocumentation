@@ -1,0 +1,131 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "studio-user-data-api",
+    "version": "reconstructed-from-decomp",
+    "x-reconstruction-note": "Reverse-engineered from decompiled RBX::OpenApi C++ client. Schemas & field types high-confidence; operation paths/methods solid; enum string values best-effort."
+  },
+  "paths": {
+    "/x-unresolved/BetaFeature/listAllBetaFeatures": {
+      "post": {
+        "operationId": "listAllBetaFeatures",
+        "tags": [
+          "BetaFeature"
+        ],
+        "x-path-unresolved": true,
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ListAllBetaFeaturesResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/BetaFeatureMetadata/getBetaFeatureMetadata": {
+      "post": {
+        "operationId": "getBetaFeatureMetadata",
+        "tags": [
+          "BetaFeatureMetadata"
+        ],
+        "x-path-unresolved": true,
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BetaFeatureMetadataDtoModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/PluginMetadata/listAllPluginMetadata": {
+      "post": {
+        "operationId": "listAllPluginMetadata",
+        "tags": [
+          "PluginMetadata"
+        ],
+        "x-path-unresolved": true,
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ListAllPluginMetadataResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "BetaFeatureDtoModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "BetaFeatureMetadataDtoModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "CreateBetaFeatureRequestModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "CreateOrUpdateBetaFeatureMetadataRequestModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "CreatePluginMetadataRequestModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "DeleteBetaFeaturesRequestModel": {
+        "type": "object",
+        "properties": {
+          "betaFeatures": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "betaFeatures"
+        ]
+      },
+      "ListAllBetaFeaturesResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "ListAllPluginMetadataResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "PluginMetadataDtoModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "UpdateBetaFeatureRequestModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "UpdatePluginMetadataRequestModel": {
+        "type": "object",
+        "properties": {}
+      }
+    }
+  }
+}

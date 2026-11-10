@@ -1,0 +1,927 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "team-create-service",
+    "version": "reconstructed-from-decomp",
+    "x-reconstruction-note": "Reverse-engineered from decompiled RBX::OpenApi C++ client. Schemas & field types high-confidence; operation paths/methods solid; enum string values best-effort."
+  },
+  "paths": {
+    "/x-unresolved/Collaboration/hasTenure": {
+      "post": {
+        "operationId": "hasTenure",
+        "tags": [
+          "Collaboration"
+        ],
+        "x-host-prefix": "apis",
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CollaborationHasTenureRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CollaborationHasTenureResultModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/Collaboration/hasTenureBulk": {
+      "post": {
+        "operationId": "hasTenureBulk",
+        "tags": [
+          "Collaboration"
+        ],
+        "x-host-prefix": "apis",
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CollaborationHasTenureBulkRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CollaborationHasTenureBulkResultModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/Collaboration/join": {
+      "post": {
+        "operationId": "join",
+        "tags": [
+          "Collaboration"
+        ],
+        "x-host-prefix": "apis",
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CollaborationJoinRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CollaborationJoinResultModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/TeamCreate/areUniversesImpacted": {
+      "post": {
+        "operationId": "areUniversesImpacted",
+        "tags": [
+          "TeamCreate"
+        ],
+        "x-host-prefix": "apis",
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AreUniversesImpactedRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AreUniversesImpactedResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/TeamCreate/createOrUpdateIsTeamCreateEnabledForUniverse": {
+      "post": {
+        "operationId": "createOrUpdateIsTeamCreateEnabledForUniverse",
+        "tags": [
+          "TeamCreate"
+        ],
+        "x-host-prefix": "apis",
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateOrUpdateIsTeamCreateEnabledForUniverseRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CreateOrUpdateIsTeamCreateEnabledForUniverseResultModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/TeamCreate/evictTeamCreatePlayer": {
+      "post": {
+        "operationId": "evictTeamCreatePlayer",
+        "tags": [
+          "TeamCreate"
+        ],
+        "x-host-prefix": "apis",
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EvictTeamCreatePlayerRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EvictTeamCreatePlayerResultModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/TeamCreate/getCanCollaborate": {
+      "post": {
+        "operationId": "getCanCollaborate",
+        "tags": [
+          "TeamCreate"
+        ],
+        "x-host-prefix": "apis",
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GetCanCollaborateRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CanCollaborateResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/TeamCreate/getIsTeamCreateEnabledForUniverse": {
+      "post": {
+        "operationId": "getIsTeamCreateEnabledForUniverse",
+        "tags": [
+          "TeamCreate"
+        ],
+        "x-host-prefix": "apis",
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GetIsTeamCreateEnabledForUniverseRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetIsTeamCreateEnabledForUniverseResultModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/TeamCreate/getTrustedFriendsLink": {
+      "post": {
+        "operationId": "getTrustedFriendsLink",
+        "tags": [
+          "TeamCreate"
+        ],
+        "x-host-prefix": "apis",
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GetTrustedFriendsLinkRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetTrustedFriendsLinkResultModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/TeamCreate/getUniverseCollaborationStatus": {
+      "post": {
+        "operationId": "getUniverseCollaborationStatus",
+        "tags": [
+          "TeamCreate"
+        ],
+        "x-host-prefix": "apis",
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GetUniverseCollaborationStatusRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetUniverseCollaborationStatusResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/TeamCreate/isTeamCreateMember": {
+      "post": {
+        "operationId": "isTeamCreateMember",
+        "tags": [
+          "TeamCreate"
+        ],
+        "x-host-prefix": "apis",
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/IsTeamCreateMemberRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/IsTeamCreateMemberResultModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/TeamCreate/multiGetCanCollaborate": {
+      "post": {
+        "operationId": "multiGetCanCollaborate",
+        "tags": [
+          "TeamCreate"
+        ],
+        "x-host-prefix": "apis",
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MultiGetCanCollaborateRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MultiGetCanCollaborateResultModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/TeamCreate/multiGetIsTeamCreateEnabledForUniverses": {
+      "post": {
+        "operationId": "multiGetIsTeamCreateEnabledForUniverses",
+        "tags": [
+          "TeamCreate"
+        ],
+        "x-host-prefix": "apis",
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MultiGetIsTeamCreateEnabledForUniversesRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MultiGetIsTeamCreateEnabledForUniversesResultModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/TeamCreate/multiUniverseGetCanCollaborate": {
+      "post": {
+        "operationId": "multiUniverseGetCanCollaborate",
+        "tags": [
+          "TeamCreate"
+        ],
+        "x-host-prefix": "apis",
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MultiUniverseGetCanCollaborateRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MultiGetCanCollaborateResultModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/TeamCreate/removeTeamCreateMembership": {
+      "post": {
+        "operationId": "removeTeamCreateMembership",
+        "tags": [
+          "TeamCreate"
+        ],
+        "x-host-prefix": "apis",
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RemoveTeamCreateMembershipRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RemoveTeamCreateMembershipResultModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AreUniversesImpactedRequestModel": {
+        "type": "object",
+        "properties": {
+          "universeIds": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        }
+      },
+      "AreUniversesImpactedResponseModel": {
+        "type": "object",
+        "properties": {
+          "Results": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/UniverseImpactedResultModel"
+            }
+          }
+        }
+      },
+      "UniverseImpactedResultModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "CanCollaborateErrorReasonEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "CanCollaborateResponseModel": {
+        "type": "object",
+        "properties": {
+          "CanCollaborate": {
+            "type": "boolean"
+          },
+          "Error": {
+            "$ref": "#/components/schemas/CanCollaborateErrorReasonEnum"
+          },
+          "UserId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "UniverseId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "RequiresTrustedConnection": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CollaborationUserModel"
+            }
+          },
+          "IsProspective": {
+            "type": "boolean"
+          },
+          "HasTenure": {
+            "type": "boolean"
+          },
+          "UserCapabilities": {
+            "$ref": "#/components/schemas/UserCapabilitiesModel"
+          }
+        }
+      },
+      "CollaborationUserModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "CollaborationBlockedUserModel": {
+        "type": "object",
+        "properties": {
+          "UserId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "ErrorReason": {
+            "$ref": "#/components/schemas/JoinErrorReasonEnum"
+          }
+        }
+      },
+      "CollaborationHasTenureBulkRequestModel": {
+        "type": "object",
+        "properties": {
+          "UniverseId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "UserIds": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        }
+      },
+      "CollaborationHasTenureBulkResultEntryModel": {
+        "type": "object",
+        "properties": {
+          "UserId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "HasTenure": {
+            "type": "boolean"
+          },
+          "EstablishedAtMs": {
+            "type": "integer",
+            "format": "int64"
+          }
+        }
+      },
+      "CollaborationHasTenureBulkResultModel": {
+        "type": "object",
+        "properties": {
+          "Results": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CollaborationHasTenureBulkResultEntryModel"
+            }
+          }
+        }
+      },
+      "CollaborationHasTenureRequestModel": {
+        "type": "object",
+        "properties": {
+          "UserId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "UniverseId": {
+            "type": "integer",
+            "format": "int64"
+          }
+        }
+      },
+      "CollaborationHasTenureResultModel": {
+        "type": "object",
+        "properties": {
+          "HasTenure": {
+            "type": "boolean"
+          },
+          "EstablishedAtMs": {
+            "type": "integer",
+            "format": "int64"
+          }
+        }
+      },
+      "CollaborationJoinRequestModel": {
+        "type": "object",
+        "properties": {
+          "UniverseId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "UserId": {
+            "type": "integer",
+            "format": "int64"
+          }
+        }
+      },
+      "CollaborationJoinResultModel": {
+        "type": "object",
+        "properties": {
+          "Success": {
+            "type": "boolean"
+          },
+          "EstablishedAtMs": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "ErrorReason": {
+            "$ref": "#/components/schemas/JoinErrorReasonEnum"
+          },
+          "FailedAgainstUserId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "RequiresTrustedConnection": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CollaborationBlockedUserModel"
+            }
+          },
+          "UserCapabilities": {
+            "$ref": "#/components/schemas/UserCapabilitiesModel"
+          }
+        }
+      },
+      "JoinErrorReasonEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "UserCapabilitiesModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "CreateOrUpdateIsTeamCreateEnabledForUniverseRequestModel": {
+        "type": "object",
+        "properties": {
+          "universe": {
+            "$ref": "#/components/schemas/UniverseIdentifierModel"
+          },
+          "isEnabled": {
+            "type": "boolean"
+          }
+        }
+      },
+      "CreateOrUpdateIsTeamCreateEnabledForUniverseResultEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "CreateOrUpdateIsTeamCreateEnabledForUniverseResultModel": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "$ref": "#/components/schemas/CreateOrUpdateIsTeamCreateEnabledForUniverseResultEnum"
+          }
+        }
+      },
+      "EvictTeamCreatePlayerRequestModel": {
+        "type": "object",
+        "properties": {
+          "targetUserId": {
+            "type": "integer",
+            "format": "int64"
+          }
+        }
+      },
+      "EvictTeamCreatePlayerResultModel": {
+        "type": "object",
+        "properties": {
+          "evictionStatus": {
+            "$ref": "#/components/schemas/TeamCreateEvictionStatusEnum"
+          }
+        }
+      },
+      "TeamCreateEvictionStatusEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "GetCanCollaborateRequestModel": {
+        "type": "object",
+        "properties": {
+          "universeId": {
+            "type": "integer",
+            "format": "int64"
+          }
+        }
+      },
+      "GetIsTeamCreateEnabledForUniverseRequestModel": {
+        "type": "object",
+        "properties": {
+          "universe": {
+            "$ref": "#/components/schemas/UniverseIdentifierModel"
+          }
+        }
+      },
+      "GetIsTeamCreateEnabledForUniverseResultModel": {
+        "type": "object",
+        "properties": {
+          "universe": {
+            "$ref": "#/components/schemas/UniverseIdentifierModel"
+          },
+          "isEnabled": {
+            "type": "boolean"
+          }
+        }
+      },
+      "UniverseIdentifierModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "GetTrustedFriendsLinkRequestModel": {
+        "type": "object",
+        "properties": {
+          "universeId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "actorUserId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "targetUserIds": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        }
+      },
+      "GetTrustedFriendsLinkResultModel": {
+        "type": "object",
+        "properties": {
+          "link": {
+            "type": "string"
+          },
+          "requiresParentPermission": {
+            "type": "boolean"
+          }
+        }
+      },
+      "GetUniverseCollaborationStatusRequestModel": {
+        "type": "object",
+        "properties": {
+          "universeId": {
+            "type": "integer",
+            "format": "int64"
+          }
+        }
+      },
+      "GetUniverseCollaborationStatusResponseModel": {
+        "type": "object",
+        "properties": {
+          "IsAdmin": {
+            "type": "boolean"
+          },
+          "EditView": {
+            "$ref": "#/components/schemas/CanCollaborateResponseModel"
+          },
+          "AdminView": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CanCollaborateResponseModel"
+            }
+          },
+          "Error": {
+            "$ref": "#/components/schemas/CanCollaborateErrorReasonEnum"
+          }
+        }
+      },
+      "IsTeamCreateMemberRequestModel": {
+        "type": "object",
+        "properties": {
+          "Target": {
+            "$ref": "#/components/schemas/TeamCreateMembershipTargetModel"
+          },
+          "Universe": {
+            "$ref": "#/components/schemas/UniverseIdentifierModel"
+          }
+        }
+      },
+      "TeamCreateMembershipTargetModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "IsTeamCreateMemberResultModel": {
+        "type": "object",
+        "properties": {
+          "IsMember": {
+            "type": "boolean"
+          }
+        }
+      },
+      "MultiGetCanCollaborateRequestModel": {
+        "type": "object",
+        "properties": {
+          "universeId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "userIds": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "format": "int64"
+            }
+          },
+          "requesterUserId": {
+            "type": "integer",
+            "format": "int64"
+          }
+        }
+      },
+      "MultiGetCanCollaborateResultModel": {
+        "type": "object",
+        "properties": {
+          "canCollaborateResponses": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CanCollaborateResponseModel"
+            }
+          }
+        }
+      },
+      "MultiGetIsTeamCreateEnabledForUniversesRequestModel": {
+        "type": "object",
+        "properties": {
+          "universeIds": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/UniverseIdentifierModel"
+            }
+          }
+        }
+      },
+      "MultiGetIsTeamCreateEnabledForUniversesResultModel": {
+        "type": "object",
+        "properties": {
+          "universeIdIsTeamCreateEnabledLookup": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "boolean"
+            }
+          }
+        }
+      },
+      "MultiUniverseGetCanCollaborateRequestModel": {
+        "type": "object",
+        "properties": {
+          "universeIds": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        }
+      },
+      "RemoveTeamCreateMembershipRequestModel": {
+        "type": "object",
+        "properties": {
+          "Target": {
+            "$ref": "#/components/schemas/TeamCreateMembershipTargetModel"
+          },
+          "Universe": {
+            "$ref": "#/components/schemas/UniverseIdentifierModel"
+          }
+        }
+      },
+      "RemoveTeamCreateMembershipResultModel": {
+        "type": "object",
+        "properties": {
+          "OperationStatus": {
+            "$ref": "#/components/schemas/TeamCreateMembershipOperationStatusEnum"
+          },
+          "EvictionStatus": {
+            "$ref": "#/components/schemas/TeamCreateEvictionStatusEnum"
+          }
+        }
+      },
+      "TeamCreateMembershipOperationStatusEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      }
+    }
+  }
+}

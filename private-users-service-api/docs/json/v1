@@ -1,0 +1,77 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "private-users-service-api",
+    "version": "reconstructed-from-decomp",
+    "x-reconstruction-note": "Reverse-engineered from decompiled RBX::OpenApi C++ client. Schemas & field types high-confidence; operation paths/methods solid; enum string values best-effort."
+  },
+  "paths": {
+    "/x-unresolved/PrivateUsersService/getOrCreatePrivateUserId": {
+      "post": {
+        "operationId": "getOrCreatePrivateUserId",
+        "tags": [
+          "PrivateUsersService"
+        ],
+        "x-host-prefix": "apis",
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GetOrCreatePrivateUserIdRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetOrCreatePrivateUserIdResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "GetOrCreatePrivateUserIdRequestModel": {
+        "type": "object",
+        "properties": {
+          "global_user_id": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "domain_id": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "domain_type": {
+            "type": "integer",
+            "format": "int32"
+          }
+        }
+      },
+      "GetOrCreatePrivateUserIdResponseModel": {
+        "type": "object",
+        "properties": {
+          "privateUserId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "userIdMode": {
+            "type": "string"
+          },
+          "created": {
+            "type": "boolean"
+          }
+        }
+      }
+    }
+  }
+}

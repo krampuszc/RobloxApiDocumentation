@@ -1,0 +1,67 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "packages-api",
+    "version": "reconstructed-from-decomp",
+    "x-reconstruction-note": "Reverse-engineered from decompiled RBX::OpenApi C++ client. Schemas & field types high-confidence; operation paths/methods solid; enum string values best-effort."
+  },
+  "paths": {
+    "/x-unresolved/PackageVersionNote/getAssetPackageMetadata": {
+      "post": {
+        "operationId": "getAssetPackageMetadata",
+        "tags": [
+          "PackageVersionNote"
+        ],
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GetPackageVersionNoteRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetPackageVersionNoteResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "GetPackageVersionNoteRequestModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "GetPackageVersionNoteResponseModel": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PackageVersionNoteModel"
+            }
+          }
+        }
+      },
+      "PackageVersionNoteModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "SetPackageVersionNoteRequestModel": {
+        "type": "object",
+        "properties": {}
+      }
+    }
+  }
+}

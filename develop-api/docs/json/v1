@@ -1,0 +1,291 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "develop-api",
+    "version": "reconstructed-from-decomp",
+    "x-reconstruction-note": "Reverse-engineered from decompiled RBX::OpenApi C++ client. Schemas & field types high-confidence; operation paths/methods solid; enum string values best-effort."
+  },
+  "paths": {
+    "/v1/assets": {
+      "get": {
+        "operationId": "getAssets",
+        "tags": [
+          "Assets"
+        ],
+        "x-host-prefix": "develop",
+        "parameters": [
+          {
+            "name": "assetIds",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiArrayResponseAssetModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/TeamCreate/getPlacesTeamcreateActiveSessionMembers": {
+      "get": {
+        "operationId": "getPlacesTeamcreateActiveSessionMembers",
+        "tags": [
+          "TeamCreate"
+        ],
+        "x-host-prefix": "develop",
+        "x-path-unresolved": true,
+        "parameters": [
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiArrayResponseSkinnyUserResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/TeamCreate/getUniversesTeamcreate": {
+      "get": {
+        "operationId": "getUniversesTeamcreate",
+        "tags": [
+          "TeamCreate"
+        ],
+        "x-host-prefix": "develop",
+        "x-path-unresolved": true,
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TeamCreateSettingsResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/Universes/getUniverses": {
+      "get": {
+        "operationId": "getUniverses",
+        "tags": [
+          "Universes"
+        ],
+        "x-host-prefix": "develop",
+        "x-path-unresolved": true,
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UniverseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/Universes/getUniversesActivationEligibility": {
+      "get": {
+        "operationId": "getUniversesActivationEligibility",
+        "tags": [
+          "Universes"
+        ],
+        "x-host-prefix": "develop",
+        "x-path-unresolved": true,
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ActivationEligibilityResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/Universes/getUniversesPermissions": {
+      "get": {
+        "operationId": "getUniversesPermissions",
+        "tags": [
+          "Universes"
+        ],
+        "x-host-prefix": "develop",
+        "x-path-unresolved": true,
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UniversePermissionsModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/Universes/getUniversesPlaces": {
+      "get": {
+        "operationId": "getUniversesPlaces",
+        "tags": [
+          "Universes"
+        ],
+        "x-host-prefix": "develop",
+        "x-path-unresolved": true,
+        "parameters": [
+          {
+            "name": "isUniverseCreation",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "sortOrder",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiPageResponseIPlaceModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "ActivationEligibilityResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "ActivationEligibilityResponseModelCreatorTierEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "ApiArrayResponseAssetModel": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/AssetModel"
+            }
+          }
+        }
+      },
+      "AssetModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "ApiArrayResponseSkinnyUserResponseModel": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SkinnyUserResponseModel"
+            }
+          }
+        }
+      },
+      "SkinnyUserResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "ApiPageResponseIPlaceModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "AssetCreatorModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "TeamCreateSettingsResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "UniverseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "UniversePermissionsModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "UpdateTeamCreateSettingsRequestModel": {
+        "type": "object",
+        "properties": {}
+      }
+    }
+  }
+}

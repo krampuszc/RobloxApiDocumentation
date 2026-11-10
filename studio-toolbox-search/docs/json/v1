@@ -1,0 +1,157 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "studio-toolbox-search",
+    "version": "reconstructed-from-decomp",
+    "x-reconstruction-note": "Reverse-engineered from decompiled RBX::OpenApi C++ client. Schemas & field types high-confidence; operation paths/methods solid; enum string values best-effort."
+  },
+  "paths": {
+    "/x-unresolved/ToolboxService/getItemsDetails": {
+      "post": {
+        "operationId": "getItemsDetails",
+        "tags": [
+          "ToolboxService"
+        ],
+        "x-path-unresolved": true,
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ToolboxItemDetailsApiEnumerableResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AgeGuidelineEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "AgeGuidelinesModel": {
+        "type": "object",
+        "properties": {
+          "ageGuideline": {
+            "$ref": "#/components/schemas/AgeGuidelineEnum"
+          },
+          "blood": {
+            "$ref": "#/components/schemas/BloodModel"
+          },
+          "violence": {
+            "$ref": "#/components/schemas/ViolenceModel"
+          },
+          "profanity": {
+            "$ref": "#/components/schemas/ProfanityModel"
+          },
+          "alcohol": {
+            "$ref": "#/components/schemas/AlcoholModel"
+          },
+          "romance": {
+            "$ref": "#/components/schemas/RomanceModel"
+          }
+        }
+      },
+      "BloodModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "ViolenceModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "ProfanityModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "AlcoholModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "RomanceModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "AlcoholPresenceEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "AssetModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "AudioDetailsModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "AssetSubTypeEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "VisibilityStatusEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "AudioTypeEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "BloodLevelEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "BloodRealismEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "CreatorModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "CreatorTypeEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "ProductModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "ProfanityPresenceEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "RomanceTypeEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "ToolboxItemDetailsApiEnumerableResponseModel": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ToolboxItemDetailsModel"
+            }
+          }
+        }
+      },
+      "ToolboxItemDetailsModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "VotingModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "ViolenceIntensityEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      }
+    }
+  }
+}

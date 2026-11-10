@@ -1,0 +1,206 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "dmaas",
+    "version": "reconstructed-from-decomp",
+    "x-reconstruction-note": "Reverse-engineered from decompiled RBX::OpenApi C++ client. Schemas & field types high-confidence; operation paths/methods solid; enum string values best-effort."
+  },
+  "paths": {
+    "/cloud-engine-compute/v1/game-server-internal/{gameId}/{executionId}/ack": {
+      "post": {
+        "operationId": "ackExecution",
+        "tags": [
+          "GameServerInternal"
+        ],
+        "x-host-prefix": "apis",
+        "parameters": [
+          {
+            "name": "gameId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "executionId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AckExecutionResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/cloud-engine-compute/v1/game-server-internal/{gameId}/queued": {
+      "get": {
+        "operationId": "getOldestQueuedExecution",
+        "tags": [
+          "GameServerInternal"
+        ],
+        "x-host-prefix": "apis",
+        "parameters": [
+          {
+            "name": "gameId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TeamCreateExecutionCsmMessageModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/cloud/v1/team-create-execution-internal/{gameId}/{executionId}/ack": {
+      "post": {
+        "operationId": "ackExecution",
+        "tags": [
+          "TeamCreateExecutionInternal"
+        ],
+        "x-host-prefix": "apis",
+        "parameters": [
+          {
+            "name": "gameId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "executionId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AckExecutionResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/cloud/v1/team-create-execution-internal/{gameId}/queued": {
+      "get": {
+        "operationId": "getOldestQueuedExecution",
+        "tags": [
+          "TeamCreateExecutionInternal"
+        ],
+        "x-host-prefix": "apis",
+        "parameters": [
+          {
+            "name": "gameId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TeamCreateExecutionCsmMessageModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AckExecutionResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "CaptureArgumentsModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "CompileLuauArgumentsModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "ExecuteLuauArgumentsModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "ExecutionErrorCodeEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "ExecutionSourceEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "InternalExecutionResultRequestModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "TeamCreateExecutionErrorModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "TeamCreateExecutionLogModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "MessageTypeEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "SaveAndPublishArgumentsModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "TeamCreateExecutionCsmMessageModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "ToolNameEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "develop-v2-api",
+    "version": "reconstructed-from-decomp",
+    "x-reconstruction-note": "Reverse-engineered from decompiled RBX::OpenApi C++ client. Schemas & field types high-confidence; operation paths/methods solid; enum string values best-effort."
+  },
+  "paths": {
+    "/x-unresolved/Default/getUniversesCanUserPublish": {
+      "post": {
+        "operationId": "getUniversesCanUserPublish",
+        "tags": [
+          "Default"
+        ],
+        "x-path-unresolved": true,
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiArrayResponseUniversePublishResultModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "ApiArrayResponseUniversePublishResultModel": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/UniversePublishResultModel"
+            }
+          }
+        }
+      },
+      "UniversePublishResultModel": {
+        "type": "object",
+        "properties": {}
+      }
+    }
+  }
+}

@@ -1,0 +1,302 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "mesh-texturing-service",
+    "version": "reconstructed-from-decomp",
+    "x-reconstruction-note": "Reverse-engineered from decompiled RBX::OpenApi C++ client. Schemas & field types high-confidence; operation paths/methods solid; enum string values best-effort."
+  },
+  "paths": {
+    "/mesh-texturing/cancel": {
+      "post": {
+        "operationId": "cancelTexture",
+        "tags": [
+          "Entities"
+        ],
+        "x-host-prefix": "apis",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CancelTextureRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CancelTextureResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/mesh-texturing/job": {
+      "get": {
+        "operationId": "getJob",
+        "tags": [
+          "Entities"
+        ],
+        "x-host-prefix": "apis",
+        "parameters": [
+          {
+            "name": "jobId",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/JobInformationResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/mesh-texturing/quota": {
+      "get": {
+        "operationId": "getQuota",
+        "tags": [
+          "Entities"
+        ],
+        "x-host-prefix": "apis",
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/QuotaResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/mesh-texturing/v1/generation-list": {
+      "get": {
+        "operationId": "getRecentGeneration",
+        "tags": [
+          "Entities"
+        ],
+        "x-host-prefix": "apis",
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GenerationListResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/mesh-texturing/v1/generation-feedback": {
+      "post": {
+        "operationId": "setGenerationFeedback",
+        "tags": [
+          "Entities"
+        ],
+        "x-host-prefix": "apis",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SetGenerationFeedbackRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GenerationListResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/mesh-texturing/v2/text-to-preview": {
+      "post": {
+        "operationId": "textToPreview",
+        "tags": [
+          "MeshTexture"
+        ],
+        "x-host-prefix": "apis",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TextToPreviewRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/JobResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/mesh-texturing/v2/text-to-texture": {
+      "post": {
+        "operationId": "textToTexture",
+        "tags": [
+          "MeshTexture"
+        ],
+        "x-host-prefix": "apis",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TextToTextureRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/JobResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "CancelTextureRequestModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "CancelTextureResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "DeleteRecentGenerationRequestModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "FeedbackStatusEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "GenerationFeedbackModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "GenerationItemModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "GenerationListResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "JobInformationResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "StatusEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "TextureErrorModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "JobResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "Matrix4x4Model": {
+        "type": "object",
+        "properties": {}
+      },
+      "MeshDataModel": {
+        "type": "object",
+        "properties": {
+          "assetId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "transform": {
+            "$ref": "#/components/schemas/Matrix4x4Model"
+          },
+          "meshPart": {
+            "$ref": "#/components/schemas/MeshPartModel"
+          }
+        }
+      },
+      "MeshPartModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "QuotaResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "SetGenerationFeedbackRequestModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "StyleControlModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "TextToPreviewRequestModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "Vector3Model": {
+        "type": "object",
+        "properties": {}
+      },
+      "TextToTextureRequestModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "TextureErrorTypeEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      }
+    }
+  }
+}

@@ -1,0 +1,501 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "avatar-auto-setup-api",
+    "version": "reconstructed-from-decomp",
+    "x-reconstruction-note": "Reverse-engineered from decompiled RBX::OpenApi C++ client. Schemas & field types high-confidence; operation paths/methods solid; enum string values best-effort."
+  },
+  "paths": {
+    "/x-unresolved/AvatarAutoSetup/cancelAutoSetup": {
+      "post": {
+        "operationId": "cancelAutoSetup",
+        "tags": [
+          "AvatarAutoSetup"
+        ],
+        "x-host-prefix": "apis",
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CancelAutoSetupRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CancelAutoSetupResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/AvatarAutoSetup/getAutoSetup": {
+      "get": {
+        "operationId": "getAutoSetup",
+        "tags": [
+          "AvatarAutoSetup"
+        ],
+        "x-host-prefix": "apis",
+        "x-path-unresolved": true,
+        "parameters": [
+          {
+            "name": "jobId",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetAutoSetupResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/AvatarAutoSetup/getVersion": {
+      "get": {
+        "operationId": "getVersion",
+        "tags": [
+          "AvatarAutoSetup"
+        ],
+        "x-host-prefix": "apis",
+        "x-path-unresolved": true,
+        "parameters": [
+          {
+            "name": "JobId",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/VersionResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/AvatarAutoSetup/mirrorAutoSetup": {
+      "post": {
+        "operationId": "mirrorAutoSetup",
+        "tags": [
+          "AvatarAutoSetup"
+        ],
+        "x-host-prefix": "apis",
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MirrorAutoSetupRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/QueueAutoSetupResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/AvatarAutoSetup/queueAutoSetup": {
+      "post": {
+        "operationId": "queueAutoSetup",
+        "tags": [
+          "AvatarAutoSetup"
+        ],
+        "x-host-prefix": "apis",
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/QueueAutoSetupRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/QueueAutoSetupResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AssetCreatorTypeEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "AssetPermissionsModel": {
+        "type": "object",
+        "properties": {
+          "ownerId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "assetCreatorType": {
+            "$ref": "#/components/schemas/AssetCreatorTypeEnum"
+          }
+        }
+      },
+      "AutoSetupMetadataModel": {
+        "type": "object",
+        "properties": {
+          "message": {
+            "type": "string"
+          },
+          "level": {
+            "type": "string"
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "AutoSetupMetadataNotificationModel": {
+        "type": "object",
+        "properties": {
+          "notification_type": {
+            "type": "string"
+          },
+          "job_id": {
+            "type": "string"
+          },
+          "metadata": {
+            "$ref": "#/components/schemas/AutoSetupMetadataModel"
+          }
+        }
+      },
+      "AutoSetupOptionsModel": {
+        "type": "object",
+        "properties": {
+          "decimationOptions": {
+            "$ref": "#/components/schemas/DecimationOptionsEnum"
+          },
+          "R15Plus": {
+            "type": "boolean"
+          },
+          "alignFrontAngle": {
+            "type": "boolean"
+          },
+          "frontPlaneNormal": {
+            "$ref": "#/components/schemas/Vector3Model"
+          },
+          "avatarType": {
+            "$ref": "#/components/schemas/AvatarSetupPresetsEnum"
+          },
+          "clothingOnlyWithTemplateBody": {
+            "type": "boolean"
+          },
+          "enableAdditionalHeadProcessing": {
+            "type": "boolean"
+          },
+          "skipStage": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/StageSkipSetEnum"
+            }
+          },
+          "disableBodyCagePostProcessing": {
+            "type": "boolean"
+          },
+          "disableBodyProxyRemesh": {
+            "type": "boolean"
+          },
+          "disableOrientationPrediction": {
+            "type": "boolean"
+          },
+          "fileType": {
+            "type": "string"
+          },
+          "includeAvatarWithClothing": {
+            "type": "boolean"
+          },
+          "serverSideUpload": {
+            "type": "boolean"
+          },
+          "useDecalToDynamicHead": {
+            "type": "boolean"
+          }
+        }
+      },
+      "DecimationOptionsEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "Vector3Model": {
+        "type": "object",
+        "properties": {}
+      },
+      "AvatarSetupPresetsEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "StageSkipSetEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "AutoSetupProgressModel": {
+        "type": "object",
+        "properties": {
+          "EstimatedWaitDurationSeconds": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "progress_status": {
+            "$ref": "#/components/schemas/ProgressStatusModel"
+          },
+          "job_status": {
+            "$ref": "#/components/schemas/JobStatusEnum"
+          },
+          "completion_percentage": {
+            "$ref": "#/components/schemas/CompletionPercentageModel"
+          },
+          "clothing_count": {
+            "type": "integer",
+            "format": "int32"
+          }
+        }
+      },
+      "ProgressStatusModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "CompletionPercentageModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "AutoSetupProgressNotificationModel": {
+        "type": "object",
+        "properties": {
+          "notification_type": {
+            "type": "string"
+          },
+          "job_id": {
+            "type": "string"
+          },
+          "progress": {
+            "$ref": "#/components/schemas/AutoSetupProgressModel"
+          }
+        }
+      },
+      "CancelAutoSetupRequestModel": {
+        "type": "object",
+        "properties": {
+          "job_id": {
+            "type": "string"
+          }
+        }
+      },
+      "CancelAutoSetupResponseModel": {
+        "type": "object",
+        "properties": {
+          "job_id": {
+            "type": "string"
+          },
+          "job_status": {
+            "$ref": "#/components/schemas/JobStatusEnum"
+          },
+          "message": {
+            "type": "string"
+          }
+        }
+      },
+      "JobStatusEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "ErrorCodeEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "GetAutoSetupResponseModel": {
+        "type": "object",
+        "properties": {
+          "job_id": {
+            "type": "string"
+          },
+          "model_asset_id": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "error_status": {
+            "$ref": "#/components/schemas/ErrorCodeEnum"
+          },
+          "message": {
+            "type": "string"
+          },
+          "canceled": {
+            "type": "boolean"
+          },
+          "warnings": {
+            "type": "string"
+          },
+          "auto_setup_progress": {
+            "$ref": "#/components/schemas/AutoSetupProgressModel"
+          },
+          "job_status": {
+            "$ref": "#/components/schemas/JobStatusEnum"
+          },
+          "progress": {
+            "$ref": "#/components/schemas/ProgressStatusModel"
+          },
+          "texture_asset_id": {
+            "type": "integer",
+            "format": "int64"
+          }
+        }
+      },
+      "MirrorAutoSetupRequestModel": {
+        "type": "object",
+        "properties": {
+          "model_asset": {
+            "$ref": "#/components/schemas/ModelAssetModel"
+          },
+          "model_binary": {
+            "$ref": "#/components/schemas/ModelBinaryModel"
+          },
+          "export_file_type": {
+            "type": "string"
+          }
+        }
+      },
+      "ModelAssetModel": {
+        "type": "object",
+        "properties": {
+          "model_asset_id": {
+            "type": "string"
+          },
+          "model_asset_url_override": {
+            "type": "string"
+          }
+        }
+      },
+      "ModelBinaryModel": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "type": "string"
+          },
+          "permissions": {
+            "$ref": "#/components/schemas/AssetPermissionsModel"
+          }
+        }
+      },
+      "ProgressEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "QueueAutoSetupRequestModel": {
+        "type": "object",
+        "properties": {
+          "model_asset": {
+            "$ref": "#/components/schemas/ModelAssetModel"
+          },
+          "model_binary": {
+            "$ref": "#/components/schemas/ModelBinaryModel"
+          },
+          "telemetry_metadata": {
+            "$ref": "#/components/schemas/TelemetryMetadataModel"
+          },
+          "metadata": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            }
+          },
+          "modelName": {
+            "type": "string"
+          },
+          "options": {
+            "$ref": "#/components/schemas/AutoSetupOptionsModel"
+          }
+        }
+      },
+      "TelemetryMetadataModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "QueueAutoSetupResponseModel": {
+        "type": "object",
+        "properties": {
+          "job_id": {
+            "type": "string"
+          },
+          "job_status": {
+            "$ref": "#/components/schemas/JobStatusEnum"
+          },
+          "message": {
+            "type": "string"
+          },
+          "estimated_wait_duration_seconds": {
+            "type": "integer",
+            "format": "int32"
+          }
+        }
+      },
+      "RequestTypeEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "VersionResponseModel": {
+        "type": "object",
+        "properties": {
+          "version": {
+            "$ref": "#/components/schemas/RequestTypeEnum"
+          },
+          "message": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

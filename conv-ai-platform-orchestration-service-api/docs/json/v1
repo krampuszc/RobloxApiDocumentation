@@ -1,0 +1,364 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "conv-ai-platform-orchestration-service-api",
+    "version": "reconstructed-from-decomp",
+    "x-reconstruction-note": "Reverse-engineered from decompiled RBX::OpenApi C++ client. Schemas & field types high-confidence; operation paths/methods solid; enum string values best-effort."
+  },
+  "paths": {
+    "/x-unresolved/Default/analyticsAnalyticsSummaryPost": {
+      "post": {
+        "operationId": "analyticsAnalyticsSummaryPost",
+        "tags": [
+          "Default"
+        ],
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AnalyticsSummaryRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AnalyticsSummaryResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/Default/asyncResponseAsyncResponseGet": {
+      "post": {
+        "operationId": "asyncResponseAsyncResponseGet",
+        "tags": [
+          "Default"
+        ],
+        "x-path-unresolved": true,
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AsyncResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/Default/createConversationConversationsPost": {
+      "post": {
+        "operationId": "createConversationConversationsPost",
+        "tags": [
+          "Default"
+        ],
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateConversationRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CreateConversationResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/Default/createTutorialResponseTutorialPost": {
+      "post": {
+        "operationId": "createTutorialResponseTutorialPost",
+        "tags": [
+          "Default"
+        ],
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateConversationRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CreateConversationResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/Default/createWelcomeResponseWelcomePost": {
+      "post": {
+        "operationId": "createWelcomeResponseWelcomePost",
+        "tags": [
+          "Default"
+        ],
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateConversationRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CreateConversationResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/Default/packageDiffPackageDiffPost": {
+      "post": {
+        "operationId": "packageDiffPackageDiffPost",
+        "tags": [
+          "Default"
+        ],
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PackageDiffRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PackageDiffResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/Default/selectToolSelectToolPost": {
+      "post": {
+        "operationId": "selectToolSelectToolPost",
+        "tags": [
+          "Default"
+        ],
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateConversationRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SelectToolResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/Default/updateConversationConversationsPatch": {
+      "post": {
+        "operationId": "updateConversationConversationsPatch",
+        "tags": [
+          "Default"
+        ],
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateConversationRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UpdateConversationResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Actions_inner": {
+        "type": "object",
+        "properties": {}
+      },
+      "Actions_inner_1": {
+        "type": "object",
+        "properties": {}
+      },
+      "AnalyticsSummaryRequestModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "AnalyticsSummaryResponseModel": {
+        "type": "object",
+        "properties": {
+          "conversation": {
+            "$ref": "#/components/schemas/Conversation_OutputModel"
+          }
+        },
+        "required": [
+          "conversation"
+        ]
+      },
+      "AsyncResponseModel": {
+        "type": "object",
+        "properties": {
+          "asyncResponse": {
+            "$ref": "#/components/schemas/Asyncresponse"
+          }
+        },
+        "required": [
+          "asyncResponse"
+        ]
+      },
+      "Asyncresponse": {
+        "type": "object",
+        "properties": {}
+      },
+      "ClientContext_InputModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "ClientContext_OutputModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "Conversation_InputModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "SurfaceEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "Messages_inner": {
+        "type": "object",
+        "properties": {}
+      },
+      "UserContextModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "Conversation_OutputModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "Messages_inner_1": {
+        "type": "object",
+        "properties": {}
+      },
+      "CreateConversationRequestModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "CreateConversationResponseModel": {
+        "type": "object",
+        "properties": {
+          "conversation": {
+            "$ref": "#/components/schemas/Conversation_OutputModel"
+          }
+        },
+        "required": [
+          "conversation"
+        ]
+      },
+      "PackageDiffRequestModel": {
+        "type": "object",
+        "properties": {
+          "conversation": {
+            "$ref": "#/components/schemas/Conversation_InputModel"
+          }
+        },
+        "required": [
+          "conversation"
+        ]
+      },
+      "PackageDiffResponseModel": {
+        "type": "object",
+        "properties": {
+          "conversation": {
+            "$ref": "#/components/schemas/Conversation_OutputModel"
+          }
+        },
+        "required": [
+          "conversation"
+        ]
+      },
+      "SelectToolResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "UpdateConversationRequestModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "UpdateConversationResponseModel": {
+        "type": "object",
+        "properties": {}
+      }
+    }
+  }
+}

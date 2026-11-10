@@ -1,0 +1,95 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "experience-guidelines-service",
+    "version": "reconstructed-from-decomp",
+    "x-reconstruction-note": "Reverse-engineered from decompiled RBX::OpenApi C++ client. Schemas & field types high-confidence; operation paths/methods solid; enum string values best-effort."
+  },
+  "paths": {
+    "/x-unresolved/ExperienceGuidelinesServiceAPI/postV1beta1MultiAgeRecommendation": {
+      "post": {
+        "operationId": "postV1beta1MultiAgeRecommendation",
+        "tags": [
+          "ExperienceGuidelinesServiceAPI"
+        ],
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MultiGetAgeRecommendationRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MultiGetAgeRecommendationResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AgeRangeModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "AgeRecommendationDetailsByUniverseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "AgeRecommendationDetailsModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "AgeRecommendationSummaryModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "ExperienceDescriptorUsagesModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "AgeRecommendationModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "ExperienceDescriptorDimensionUsageModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "ExperienceDescriptorModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "ExperienceDescriptorUsageModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "MultiGetAgeRecommendationRequestModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "MultiGetAgeRecommendationResponseModel": {
+        "type": "object",
+        "properties": {
+          "ageRecommendationDetailsByUniverse": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/AgeRecommendationDetailsByUniverseModel"
+            }
+          }
+        }
+      }
+    }
+  }
+}

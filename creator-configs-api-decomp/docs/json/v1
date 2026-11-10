@@ -1,0 +1,568 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "creator-configs-api",
+    "version": "reconstructed-from-decomp",
+    "x-reconstruction-note": "Reverse-engineered from decompiled RBX::OpenApi C++ client. Schemas & field types high-confidence; operation paths/methods solid; enum string values best-effort."
+  },
+  "paths": {
+    "/creator-configs-api/v1/rcc/resource/{resourceType}/id/{resourceId}/config/latest": {
+      "get": {
+        "operationId": "getRccResourceIdConfigLatest",
+        "tags": [
+          "CreatorConfigsAPI"
+        ],
+        "x-host-prefix": "apis",
+        "parameters": [
+          {
+            "name": "resourceType",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "resourceId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "rcc.configVersion",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "rcc.gameServerId",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RccGetLatestResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/creator-configs-api/v1/rcc/resource/{resourceType}/id/{resourceId}/experimental/config": {
+      "get": {
+        "operationId": "getRccResourceIdExperimentalConfig",
+        "tags": [
+          "CreatorConfigsAPI"
+        ],
+        "x-host-prefix": "apis",
+        "parameters": [
+          {
+            "name": "resourceType",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "resourceId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "data.userId",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "data.configurationVersion",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RccGetExperimentalConfigResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/creator-configs-api/v1/rcc/resource/{resourceType}/id/{resourceId}/repository/{repositoryType}/config/latest": {
+      "get": {
+        "operationId": "getRccResourceIdRepositoryConfigLatest",
+        "tags": [
+          "CreatorConfigsAPI"
+        ],
+        "x-host-prefix": "apis",
+        "parameters": [
+          {
+            "name": "resourceType",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "resourceId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "repositoryType",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "rcc.configVersion",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "rcc.gameServerId",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RccGetLatestForRepositoryResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/creator-configs-api/v1/studio/resource/{resourceType}/id/{resourceId}/config/latest": {
+      "get": {
+        "operationId": "getStudioResourceIdConfigLatest",
+        "tags": [
+          "CreatorConfigsAPI"
+        ],
+        "x-host-prefix": "apis",
+        "parameters": [
+          {
+            "name": "resourceType",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "resourceId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "rcc.configVersion",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "rcc.gameServerId",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StudioGetLatestResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/creator-configs-api/v1/studio/resource/{resourceType}/id/{resourceId}/repository/{repositoryType}/config/latest": {
+      "get": {
+        "operationId": "getStudioResourceIdRepositoryConfigLatest",
+        "tags": [
+          "CreatorConfigsAPI"
+        ],
+        "x-host-prefix": "apis",
+        "parameters": [
+          {
+            "name": "resourceType",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "resourceId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "repositoryType",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "rcc.configVersion",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "rcc.gameServerId",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StudioGetLatestForRepositoryResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/creator-configs-api/v1/rcc/resource/{resourceType}/id/{resourceId}/experimental/config/evaluate": {
+      "post": {
+        "operationId": "postRccResourceIdExperimentalConfigEvaluate",
+        "tags": [
+          "CreatorConfigsAPI"
+        ],
+        "x-host-prefix": "apis",
+        "parameters": [
+          {
+            "name": "resourceType",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "resourceId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RccExperimentDataModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RccEvaluateExperimentalConfigResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AttributeTypeEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "EntryUsageModel": {
+        "type": "object",
+        "properties": {
+          "lastAccessedTime": {
+            "type": "string"
+          },
+          "defaultValue": {
+            "type": "string"
+          },
+          "valueConflict": {
+            "$ref": "#/components/schemas/ValueConflictEnum"
+          }
+        }
+      },
+      "ValueConflictEnum": {
+        "type": "string",
+        "enum": [
+          "VALUE_CONFLICT_CONFLICTING_DEFAULT_VALUE",
+          "VALUE_CONFLICT_CONFLICTING_DEFAULT_TYPE"
+        ]
+      },
+      "ExperimentalEntryModel": {
+        "type": "object",
+        "properties": {
+          "key": {
+            "type": "string"
+          },
+          "value": {
+            "type": "string"
+          },
+          "layer": {
+            "type": "string"
+          },
+          "exposureEventSignal": {
+            "type": "string"
+          }
+        }
+      },
+      "NamespaceUsageModel": {
+        "type": "object",
+        "properties": {
+          "entryUsage": {
+            "type": "object",
+            "additionalProperties": {
+              "$ref": "#/components/schemas/EntryUsageModel"
+            }
+          }
+        }
+      },
+      "RccEntryModel": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string"
+          },
+          "conditionalValues": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "RccEvaluateExperimentalConfigResponseModel": {
+        "type": "object",
+        "properties": {
+          "configurationNamespaces": {
+            "type": "object",
+            "additionalProperties": {
+              "$ref": "#/components/schemas/RccExperimentalNamespaceModel"
+            }
+          }
+        }
+      },
+      "RccExperimentDataModel": {
+        "type": "object",
+        "properties": {
+          "userId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "configurationVersion": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "targetAttributes": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TargetAttributeModel"
+            }
+          }
+        }
+      },
+      "TargetAttributeModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "RccExperimentalNamespaceModel": {
+        "type": "object",
+        "properties": {
+          "entries": {
+            "type": "object",
+            "additionalProperties": {
+              "$ref": "#/components/schemas/ExperimentalEntryModel"
+            }
+          }
+        }
+      },
+      "RccGetExperimentalConfigResponseModel": {
+        "type": "object",
+        "properties": {
+          "configurationNamespaces": {
+            "type": "object",
+            "additionalProperties": {
+              "$ref": "#/components/schemas/RccExperimentalNamespaceModel"
+            }
+          }
+        }
+      },
+      "RccGetLatestForRepositoryResponseModel": {
+        "type": "object",
+        "properties": {
+          "configVersion": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "configurationNamespaces": {
+            "type": "object",
+            "additionalProperties": {
+              "$ref": "#/components/schemas/RccNamespaceExtendedModel"
+            }
+          }
+        }
+      },
+      "RccNamespaceExtendedModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "RccGetLatestResponseModel": {
+        "type": "object",
+        "properties": {
+          "configVersion": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "configurationNamespaces": {
+            "type": "object",
+            "additionalProperties": {
+              "$ref": "#/components/schemas/RccNamespaceModel"
+            }
+          }
+        }
+      },
+      "RccNamespaceModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "RccUsageModel": {
+        "type": "object",
+        "properties": {
+          "namespaceUsage": {
+            "type": "object",
+            "additionalProperties": {
+              "$ref": "#/components/schemas/NamespaceUsageModel"
+            }
+          }
+        }
+      },
+      "RepositoryTypeEnum": {
+        "type": "string",
+        "enum": [
+          "REPOSITORY_TYPE_UNIVERSE_CONFIGURATION",
+          "REPOSITORY_TYPE_MATCHMAKING_CONFIGURATION",
+          "REPOSITORY_TYPE_DATA_STORES_CONFIGURATION",
+          "REPOSITORY_TYPE_EXTENDED_SERVICES"
+        ]
+      },
+      "ResourceTypeEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "StudioGetLatestForRepositoryResponseModel": {
+        "type": "object",
+        "properties": {
+          "configVersion": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "configurationNamespaces": {
+            "type": "object",
+            "additionalProperties": {
+              "$ref": "#/components/schemas/RccNamespaceExtendedModel"
+            }
+          }
+        }
+      },
+      "StudioGetLatestResponseModel": {
+        "type": "object",
+        "properties": {
+          "configVersion": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "configurationNamespaces": {
+            "type": "object",
+            "additionalProperties": {
+              "$ref": "#/components/schemas/RccNamespaceModel"
+            }
+          }
+        }
+      }
+    }
+  }
+}

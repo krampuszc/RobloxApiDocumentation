@@ -1,0 +1,322 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "application-authorizations-api",
+    "version": "reconstructed-from-decomp",
+    "x-reconstruction-note": "Reverse-engineered from decompiled RBX::OpenApi C++ client. Schemas & field types high-confidence; operation paths/methods solid; enum string values best-effort."
+  },
+  "paths": {
+    "/x-unresolved/Discovery/getDiscoveryConfiguration": {
+      "post": {
+        "operationId": "getDiscoveryConfiguration",
+        "tags": [
+          "Discovery"
+        ],
+        "x-path-unresolved": true,
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DiscoveryResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/Scope/getScopeConfiguration": {
+      "post": {
+        "operationId": "getScopeConfiguration",
+        "tags": [
+          "Scope"
+        ],
+        "x-path-unresolved": true,
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ScopeConfigurationResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/Scope/getScopes": {
+      "post": {
+        "operationId": "getScopes",
+        "tags": [
+          "Scope"
+        ],
+        "x-path-unresolved": true,
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ScopesConfigurationResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/Token/getTokenAuthorizationResources": {
+      "post": {
+        "operationId": "getTokenAuthorizationResources",
+        "tags": [
+          "Token"
+        ],
+        "x-host-prefix": "apis",
+        "x-path-unresolved": true,
+        "parameters": [
+          {
+            "name": "token",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetAuthorizationResourcesResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/Token/introspectToken": {
+      "post": {
+        "operationId": "introspectToken",
+        "tags": [
+          "Token"
+        ],
+        "x-host-prefix": "apis",
+        "x-path-unresolved": true,
+        "parameters": [
+          {
+            "name": "token",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TokenIntrospectionResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/Token/useAuthorizationGrant": {
+      "post": {
+        "operationId": "useAuthorizationGrant",
+        "tags": [
+          "Token"
+        ],
+        "x-host-prefix": "apis",
+        "x-path-unresolved": true,
+        "parameters": [
+          {
+            "name": "grant_type",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TokenResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/UserInfo/getUserInfo": {
+      "post": {
+        "operationId": "getUserInfo",
+        "tags": [
+          "UserInfo"
+        ],
+        "x-path-unresolved": true,
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UserInfoResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AuthenticationSystemEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "AuthorizationResourceInfoModel": {
+        "type": "object",
+        "properties": {
+          "owner": {
+            "$ref": "#/components/schemas/TargetModel"
+          },
+          "resources": {
+            "type": "object",
+            "additionalProperties": {
+              "$ref": "#/components/schemas/ResourcesModel"
+            }
+          }
+        },
+        "required": [
+          "owner",
+          "resources"
+        ]
+      },
+      "ResourcesModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "DiscoveryResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "EnvironmentEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "GetAuthorizationResourcesResponseModel": {
+        "type": "object",
+        "properties": {
+          "resource_infos": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/AuthorizationResourceInfoModel"
+            }
+          }
+        },
+        "required": [
+          "resource_infos"
+        ]
+      },
+      "OperationConfigurationEntryModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "OperationModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "OperationRiskLevelEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "ProductConfigurationEntryModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "ProductModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "ScopeConfigurationEntryModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "ScopeConfigurationResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "ScopeTypeModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "TargetTypeModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "TargetPartModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "ScopeTypeConfigurationEntryModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "ScopesConfigurationResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "TargetTypeConfigurationEntryModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "TargetPartConfigurationEntryModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "TargetModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "TargetTypeEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "TokenIntrospectionResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "TokenResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "UserInfoResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "ValueTypeEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      }
+    }
+  }
+}

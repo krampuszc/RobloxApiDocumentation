@@ -1,0 +1,197 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "auth-token-service",
+    "version": "reconstructed-from-decomp",
+    "x-reconstruction-note": "Reverse-engineered from decompiled RBX::OpenApi C++ client. Schemas & field types high-confidence; operation paths/methods solid; enum string values best-effort."
+  },
+  "paths": {
+    "/auth-token-service/v1/login/create": {
+      "post": {
+        "operationId": "createToken",
+        "tags": [
+          "Login"
+        ],
+        "x-host-prefix": "apis",
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CreateTokenResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/auth-token-service/v1/login/enterCode": {
+      "post": {
+        "operationId": "enterCode",
+        "tags": [
+          "Login"
+        ],
+        "x-host-prefix": "apis",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EnterCodeRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EnterCodeResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/auth-token-service/v1/login/metadata": {
+      "get": {
+        "operationId": "getMetadata",
+        "tags": [
+          "Login"
+        ],
+        "x-host-prefix": "apis",
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetMetadataResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/auth-token-service/v1/login/info": {
+      "post": {
+        "operationId": "info",
+        "tags": [
+          "Login"
+        ],
+        "x-host-prefix": "apis",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GetInfoRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetInfoResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/auth-token-service/v1/login/status": {
+      "post": {
+        "operationId": "status",
+        "tags": [
+          "Login"
+        ],
+        "x-host-prefix": "apis",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/StatusRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StatusResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "CreateTokenResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "DeviceInfoMetadataModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "EnterCodeRequestModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "EnterCodeResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "GetInfoRequestModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "GetInfoResponseModel": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "$ref": "#/components/schemas/TokenStatusEnum"
+          },
+          "userid": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "deviceInfoMetadata": {
+            "$ref": "#/components/schemas/DeviceInfoMetadataModel"
+          }
+        }
+      },
+      "GetMetadataResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "StatusRequestModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "StatusResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "TokenStatusEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      }
+    }
+  }
+}

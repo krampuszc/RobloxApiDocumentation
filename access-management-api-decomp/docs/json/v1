@@ -1,0 +1,72 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "access-management-api",
+    "version": "reconstructed-from-decomp",
+    "x-reconstruction-note": "Reverse-engineered from decompiled RBX::OpenApi C++ client. Schemas & field types high-confidence; operation paths/methods solid; enum string values best-effort."
+  },
+  "paths": {
+    "/access-management/v1/feature-access": {
+      "get": {
+        "operationId": "getFeatureAccess",
+        "tags": [
+          "Default"
+        ],
+        "x-host-prefix": "apis",
+        "parameters": [
+          {
+            "name": "featureNames",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "nameSpace",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/FeatureAccessListResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AccessStatusEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "FeatureAccessItemModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "FeatureAccessListResponseModel": {
+        "type": "object",
+        "properties": {
+          "features": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/FeatureAccessItemModel"
+            }
+          }
+        }
+      }
+    }
+  }
+}

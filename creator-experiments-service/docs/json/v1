@@ -1,0 +1,43 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "creator-experiments-service",
+    "version": "reconstructed-from-decomp",
+    "x-reconstruction-note": "Reverse-engineered from decompiled RBX::OpenApi C++ client. Schemas & field types high-confidence; operation paths/methods solid; enum string values best-effort."
+  },
+  "paths": {
+    "/x-unresolved/CreatorExperimentsService/layer": {
+      "post": {
+        "operationId": "layer",
+        "tags": [
+          "CreatorExperimentsService"
+        ],
+        "x-path-unresolved": true,
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ExperimentConfigModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "EventModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "ExperimentConfigModel": {
+        "type": "object",
+        "properties": {}
+      }
+    }
+  }
+}

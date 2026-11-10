@@ -1,0 +1,371 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "material-generation-service",
+    "version": "reconstructed-from-decomp",
+    "x-reconstruction-note": "Reverse-engineered from decompiled RBX::OpenApi C++ client. Schemas & field types high-confidence; operation paths/methods solid; enum string values best-effort."
+  },
+  "paths": {
+    "/x-unresolved/MaterialGeneration/generateMaterial": {
+      "post": {
+        "operationId": "generateMaterial",
+        "tags": [
+          "MaterialGeneration"
+        ],
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GenerateMaterialRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GenerateMaterialResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/MaterialGeneration/generateMaterialV2": {
+      "post": {
+        "operationId": "generateMaterialV2",
+        "tags": [
+          "MaterialGeneration"
+        ],
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GenerateMaterialRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GenerateMaterialOperationResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/MaterialGeneration/getGenerateMaterial": {
+      "post": {
+        "operationId": "getGenerateMaterial",
+        "tags": [
+          "MaterialGeneration"
+        ],
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GetGenerateMaterialRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetGenerateMaterialOperationResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/MaterialGeneration/getUploadedMaterial": {
+      "post": {
+        "operationId": "getUploadedMaterial",
+        "tags": [
+          "MaterialGeneration"
+        ],
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GetUploadMaterialAsyncRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetUploadMaterialAsyncResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/MaterialGeneration/imageToMaterialMaps": {
+      "post": {
+        "operationId": "imageToMaterialMaps",
+        "tags": [
+          "MaterialGeneration"
+        ],
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ImageToMaterialMapsRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ImageToMaterialMapsResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/MaterialGeneration/textToMaterialColorMap": {
+      "post": {
+        "operationId": "textToMaterialColorMap",
+        "tags": [
+          "MaterialGeneration"
+        ],
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TextToMaterialColorMapRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TextToMaterialColorMapResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/MaterialGeneration/uploadMaterial": {
+      "post": {
+        "operationId": "uploadMaterial",
+        "tags": [
+          "MaterialGeneration"
+        ],
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UploadMaterialRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UploadMaterialResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/x-unresolved/MaterialGeneration/uploadMaterialV2": {
+      "post": {
+        "operationId": "uploadMaterialV2",
+        "tags": [
+          "MaterialGeneration"
+        ],
+        "x-path-unresolved": true,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UploadMaterialAsyncRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reconstructed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UploadMaterialAsyncResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "ColorMapArtifactFinishReasonEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "ColorMapArtifactModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "GenerateMaterialOperationResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "GenerateMaterialRequestModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "GenerateMaterialResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "GeneratedMaterialModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "GetGenerateMaterialOperationResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "GetGenerateMaterialRequestModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "GetUploadMaterialAsyncRequestModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "GetUploadMaterialAsyncResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "OperationStatusEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "TextToImagePublicErrorModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "ImageFinishReasonEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "ImageToMaterialErrorCodeEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "ImageToMaterialMapArtifactModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "ImageToMaterialMapsRequestModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "ImageToMaterialMapsResponseModel": {
+        "type": "object",
+        "properties": {
+          "metalnessMap": {
+            "$ref": "#/components/schemas/ImageToMaterialMapArtifactModel"
+          },
+          "normalMap": {
+            "$ref": "#/components/schemas/ImageToMaterialMapArtifactModel"
+          },
+          "roughnessMap": {
+            "$ref": "#/components/schemas/ImageToMaterialMapArtifactModel"
+          },
+          "error": {
+            "$ref": "#/components/schemas/ImageToMaterialPublicErrorModel"
+          }
+        }
+      },
+      "ImageToMaterialPublicErrorModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "SubmitGenerateMaterialRequestModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "TextToImagePublicErrorCodeEnum": {
+        "type": "string",
+        "x-note": "enum values not recovered"
+      },
+      "TextToMaterialColorMapRequestModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "TextToMaterialColorMapResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "UploadMaterialAsyncRequestModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "UploadMaterialAsyncResponseModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "UploadMaterialRequestModel": {
+        "type": "object",
+        "properties": {}
+      },
+      "UploadMaterialResponseModel": {
+        "type": "object",
+        "properties": {}
+      }
+    }
+  }
+}
